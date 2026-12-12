@@ -1,0 +1,722 @@
+TITLE: Measurement error, fixed effects, and false positives in accounting research
+AUTHORS: Jared Jennings; Jung Min Kim; Joshua Lee; Daniel Taylor
+SOURCE PDF: Measurement_Error_Fixed_Effects_and_False_Positives_in_Accounti.pdf (BYU ScholarsArchive copy of the March 2022 manuscript)
+PUBLISHED VERSION (as cited on the cover page): Review of Accounting Studies, 29, 959-995 (2024)
+PAGES: 54 PDF pages (PDF page 1 is the BYU ScholarsArchive cover sheet; the manuscript's own page numbers start at "1" on PDF pages 2 and 3)
+CONVERTED: 2026-12-12
+
+CONVENTIONS USED IN THIS FILE
+- "===== PDF page N (manuscript p. X) =====" marks each page break.
+- Footnote markers in the text appear as [^N]; the footnote text is given at the bottom of the page on which it appears.
+- Tables and figures are not transcribed. Each is referenced as [TABLE N: caption -> figures/<file>.png] or [FIGURE N: caption -> figures/<file>.png]; open the PNG to read it.
+- The footer "Electronic copy available at: https://ssrn.com/abstract=3731197" printed on every manuscript page, and the BYU logo on the cover page, are omitted.
+- Italic emphasis in the PDF cannot be shown in plain text; the words are kept as printed.
+- Equations are kept as plain text, as printed: subscripts are shown with an underscore (e.g., ε_x, x_{i,t}), superscripts with ^ (e.g., σ^2), estimated values with a hat (X̂, β̂1, Ẑ), sums as Σ_{i=1}^{100}, and fractions as (numerator)/(denominator). The PDF text layer garbles these equations, so they were transcribed from the page screenshots.
+
+
+===== PDF page 1 (BYU ScholarsArchive cover sheet) =====
+
+Brigham Young University
+BYU ScholarsArchive
+
+Faculty Publications
+
+2023
+
+Measurement Error, Fixed Effects, and False Positives in Accounting Research
+
+Jared Jennings
+Washington University in St. Louis
+
+Jung Min Kim
+Northwestern University
+
+Joshua A. Lee
+Brigham Young University - Provo, josh.lee@byu.edu
+
+Daniel Taylor
+University of Pennsylvania
+
+Follow this and additional works at: https://scholarsarchive.byu.edu/facpub
+Part of the Accounting Commons
+
+Original Publication Citation
+Jennings, J., J.M. Kim, J. Lee, and D. Taylor. 2024. "Measurement error, fixed effects, and false positives in accounting research," Review of Accounting Studies, 29, 959-995
+
+BYU ScholarsArchive Citation
+Jennings, Jared; Kim, Jung Min; Lee, Joshua A.; and Taylor, Daniel, "Measurement Error, Fixed Effects, and False Positives in Accounting Research" (2023). Faculty Publications. 8485.
+https://scholarsarchive.byu.edu/facpub/8485
+
+This Peer-Reviewed Article is brought to you for free and open access by BYU ScholarsArchive. It has been accepted for inclusion in Faculty Publications by an authorized administrator of BYU ScholarsArchive. For more information, please contact ellen_amatangelo@byu.edu.
+
+
+===== PDF page 2 (manuscript p. 1, title page) =====
+
+Measurement error, fixed effects, and false positives in accounting research
+
+Jared Jennings
+Olin Business School
+Washington University in St. Louis
+
+Jung Min Kim
+Kellogg School of Management
+Northwestern University
+
+Joshua Lee
+Marriott School of Business
+Brigham Young University
+
+Daniel Taylor*
+The Wharton School
+University of Pennsylvania
+
+March 2022
+
+Abstract:
+
+We show theoretically and empirically that measurement error can bias in favor of falsely rejecting a true null hypothesis (i.e., a "false positive") and that regression models with high-dimensional fixed effects can exacerbate measurement error bias and increase the likelihood of false positives. We replicate inferences from prior work in a setting where we can directly observe the amount of measurement error and show that the combination of measurement error and fixed effects materially inflates coefficients and distorts inferences. We provide researchers with a simple diagnostic tool to assess the possibility that the combination of measurement error and fixed effects might give rise to a false positive, and encourage researchers to triangulate inferences across multiple empirical proxies and multiple fixed effect structures.
+
+Keywords: measurement error, fixed effects, causal models, accounting research
+JEL codes: C18, G17
+
+Footnote (page 2):
+*Corresponding author: dtayl@wharton.upenn.edu. We thank Beth Blankespoor, Ted Christensen, Ed deHaan, Patricia Dechow (editor), Ian Gow, Wayne Landsman, Alexander Ljungqvist, Nathan Marshall, Brian Miller, Robbie Moon, Robert Resutek, Cathy Schrand, Sarah Zechman, Frank Zhou, Christina Zhu, two anonymous reviewers, and seminar participants at the JFR mini-method conference, the City University of Hong Kong, University of Georgia, University of Iowa, University of Maryland, Michigan State University, New York University, University of Washington, and The Wharton School for helpful comments. We thank our schools for financial support. Headquarters data used in the paper are available on Josh Lee's website.
+
+
+===== PDF page 3 (manuscript p. 1) =====
+
+1. Introduction
+
+A growing literature in accounting seeks to draw causal inferences from non-experimental data. Perhaps not surprisingly, this trend toward causal inferences has led to an increasing focus on "econometric identification." Our sense is that most conversations on econometric identification in accounting research—in academic papers, in the editorial and review process, and in seminars—tend to revolve around econometric assumptions related to exogeneity and correlated omitted variables but not measurement error.[^1] While a large literature in accounting in the 1980s and 1990s focused on measurement error, the contemporary literature may be underestimating the validity threat posed by measurement error, especially as it relates to causal inferences.[^2] If anything, this threat posed by measurement error is even greater in studies seeking to draw causal inferences, where regression coefficients are often interpreted literally as estimates of economic magnitudes.
+
+To understand the extent to which researchers consider measurement error a serious concern, we survey all papers published in The Accounting Review, Journal of Accounting and Economics, Journal of Accounting Research, and Review of Accounting Studies over the past decade. We assess the extent to which these papers employ quasi-experimental designs (e.g., difference-in-differences and staggered adoption designs) and the extent to which these papers discuss validity threats arising from correlated omitted variables and measurement error. Panel A of Figure 1 shows that, in 2010, under 7% of papers used quasi-experimental designs. By 2019,
+
+Footnotes (page 3):
+[^1] Throughout the paper we use the term "measurement error" to refer to the gap between a theoretical construct and its measurement. For example, using log of total assets to measure the construct of firm size.
+[^2] As anecdotal evidence, we point to the Gow et al. (2016) survey of causal inference in accounting research. In the survey, the phrase "measurement error" never appears; "exogen-" appears nine times, and "endogen-" appears seven times. Examples of the earlier literature include the work of Christie (1987), Barth (1991), and Collins, Kothari, Shanken, and Sloan (1994). See Kothari (2001) for a review.
+
+
+===== PDF page 4 (manuscript p. 2) =====
+
+this rate more than quadruples to 33% of papers. Panel B of Figure 1 shows the percentage of papers using quasi-experimental designs that mention correlated omitted variables increases from 36.4% in 2010 to 72.5% in 2019, whereas the percentage that mention measurement error is 45.5% in 2010 and 20.3% in 2019. Interestingly, as interest in causal inferences has increased, concerns about measurement error appear to have declined. These findings appear to bear out our anecdotal experience as authors, reviewers, and editors—as researchers have become increasingly interested in econometric identification and drawing causal inferences, they have become relatively less concerned with measurement error. We aim to correct this oversight: we use a series of simulated and real-world examples to illustrate that measurement error is a credible threat to drawing causal inferences.
+
+We show theoretically and empirically that (1) measurement error can lead researchers to spuriously estimate a causal effect when none exists (a false positive), (2) that the increasingly common practice of including high-dimensional fixed effects can increase measurement error bias and increase the likelihood of false positives, and (3) that these effects are not merely theoretical—we show that they manifest in reported inferences in the literature.
+
+We begin our analysis by providing a brief review of the theoretical effects of measurement error on inferences and illustrate these effects using three distinct sets of simulations. We use these simulations to develop the intuition for how measurement error can bias in favor of rejecting a true null hypothesis and how fixed effects can exacerbate this bias. By using simulated data, we can be assured that we know the true data generating process and that the variable of interest is exogenous.
+
+In the first set of simulations, the data generating process for the dependent variable (Y) mirrors the classic case of measurement error in the independent variable of interest (X). The first set of simulations illustrates the conventional wisdom that measurement error biases against
+
+
+===== PDF page 5 (manuscript p. 3) =====
+
+rejecting the null. In the second set of simulations, we allow the measurement error (in X) to be correlated with a noisy control variable (Z). This mirrors the empirical application discussed below—where erroneous information on the state of corporate headquarters from Compustat introduces measurement error that is correlated with included control variables (e.g., size, book-to-market, leverage, etc.). Our simulations show that, when measurement error in the variable of interest is correlated with a control variable, measurement error can bias the coefficient on the variable of interest away from zero and lead to false positives. The intuition for this result is that when measurement error in the variable of interest is correlated with a control variable, the regression places weight on the variable of interest that would otherwise be placed on the control variable.
+
+In our third set of simulations, we show that high-dimensional fixed effects can exacerbate measurement error bias and lead the researcher to estimate a causal effect when none exists.[^3] In a survey of empirical studies, deHaan (2020) notes that the justification for the inclusion of fixed effects is often vague, but that the conventional wisdom is that the inclusion of fixed effects, in and of itself, yields more robust and even causal inferences.[^4] Despite the increasing use of fixed effect in accounting research, the econometrics literature warns researchers that fixed effects are
+
+Footnotes (page 5):
+[^3] The term "high-dimensional fixed effects" refers to the practice of including a large number of fixed effects in the regression specification to absorb as much variation as possible while still allowing for estimation of the coefficient of interest (e.g., Correia 2015). This practice is also colloquially known as the "kitchen sink approach to fixed effects" or "saturating the model with fixed effects." Supporting the growing popularity of this practice, deHaan (2020) reports that 96% of empirical papers published in 2019 in The Accounting Review, Journal of Accounting and Economics, and Journal of Accounting Research have a model that features a fixed effect structure, 84% have a model that features two fixed effect structures, and 29% have a model with three or more fixed effect structures.
+[^4] Khan, Serafeim, and Yoon (2016, p. 1699) best summarize the conventional wisdom on fixed effects: "The inclusion of both time and firm fixed effects in the panel regressions is a generalization of the difference-in-differences approach that allows a causal interpretation in a regression setting … The fixed effects soak up unobserved firm-specific and economy-wide factors that could otherwise cloud identification."
+
+
+===== PDF page 6 (manuscript p. 4) =====
+
+not always appropriate and can lead to spurious inferences, especially in the presence of measurement error. (See discussions by Griliches and Hausman (1986) and Pischke (2007).)
+
+In our third simulation we assume that the data generating process for the variable of interest includes a vector of firm fixed effects, and we progressively increase the amount of variation in the independent variable of interest that the fixed effects absorb. For example, if the variable of interest is stock returns, firm fixed effects will absorb very little variation (e.g., stock returns are relatively random), but, if the variable of interest is an indicator variable for whether the company has a staggered board, firm fixed effects will absorb substantial variation (e.g., there is very little within-firm variation in board structure). For the purposes of our simulations, we consider absorption rates from 10% to 90%. For reference, in our empirical application, we find firm effects absorb 99% of the variation in the independent variable of interest.[^5]
+
+We find that the inclusion of firm fixed effects in the regression specification exacerbates measurement error bias and increases the likelihood of false positives (relative to a specification without firm fixed effects). Indeed, the more variation the fixed effects absorb, the greater the measurement error bias. The intuition for this result is that including fixed effects in the regression specification sucks out the "good variation" in the independent variables (i.e., variation not due to measurement error). As a result, measurement error comprises a greater percentage of the remaining (residual) variation in the independent variable. In essence, fixed effects "throw the baby out with the bath water," which makes the regression specifications more susceptible to the measurement error biases we documented earlier and, in turn, exacerbates the likelihood the researcher finds evidence of a causal effect when none exists.
+
+Footnotes (page 6):
+[^5] See also Armstrong et al. (2022) and Donelson et al. (2022), who document similarly high absorption rates in the context of state income tax rates and universal demand laws respectively.
+
+
+===== PDF page 7 (manuscript p. 5) =====
+
+The preceding analysis suggests that the combination of measurement error and high levels of fixed absorption can generate false positives. Fortunately, the results also suggest a simple diagnostic tool researchers can use to assess the amount of variation in the independent variable of interest that is absorbed by a particular set of fixed effects: the R-squared from a regression of the independent variable of interest on the fixed effect structure. The R-squared from this regression is an estimate of the absorption rate. It indicates the fraction of variation in the independent variable that is removed, or absorbed, by the fixed effects when they are included as a control variable. While we cannot offer a definitive answer to what absorption rate is empirically acceptable, we suggest extreme caution in circumstances when fixed effects absorb more than 90% of the variation in the independent variable of interest.
+
+It is possible that the combination of measurement error and fixed effects with high absorption levels could be driving many of the results in the literature, giving rise to a false impression of a causal effect when—in truth—no such effect exists (Ohlson 2021). To shed light on this possibility, we next examine how measurement error and fixed effects affect inferences in actual research settings considered in the literature. Specifically, we examine a popular quasi-natural experimental setting where we can observe the measurement error in the treatment variable.
+
+To briefly digress, there are two broad sources of measurement error: (i) a mismatch between theoretical construct and empirical proxy and (ii) incorrect data. In some sense, the latter is a specific case of the former. A popular example of the former is the use of the number of independent directors on the board to measure corporate governance. (See a discussion by Larcker, Richardson, and Tuna 2007.) Popular examples of the latter include retroactive rounding of earnings-per-share (e.g., Payne and Thomas 2003) and incorrect event dates (e.g., Berkman and Truong 2009). While this distinction is not important for theoretical considerations of how
+
+
+===== PDF page 8 (manuscript p. 6) =====
+
+measurement error affects regression coefficients, it is of utmost importance in reliably assessing the effect of measurement error on inferences in the literature. For example, measurement error due to incorrect data can be ex post verified with absolute certainty, whereas a mismatch between theoretical construct and empirical proxy is entirely subjective and depends on the implicit theoretical assumptions one is willing to make (e.g., Bertomeu, Beyer, and Taylor 2016).[^6] So as to avoid any subjective judgments regarding what constitutes measurement error, we focus our empirical analysis on measurement error that stems from incorrect data. Specifically, we focus on measurement error that results when researchers use incorrect data on the state of the firm's corporate headquarters.
+
+A large literature exploits variation in state of corporate headquarters to estimate the causal effects of state regulations and taxes. Our survey in Appendix A reveals more than 100 papers in top journals across accounting and finance that use the state of corporate headquarters in their analysis (to define an independent variable), and that approximately 80% of these papers obtain data on the state of corporate headquarters from Compustat. (See Appendix A for survey results.) However, Compustat reports only the current location of the firm's headquarters and backfills all observations. For example, if a firm moves its headquarters from Texas to California in 2019, Compustat codes California as the state of headquarters in 2019 and in all prior years (e.g., Heider and Ljungqvist 2015; Jennings, Lee, and Matsumoto 2017). To measure the extent to which this backfilling introduces measurement error in the historical state of headquarters, we benchmark
+
+Footnotes (page 8):
+[^6] To illustrate this distinction, consider the following passage from Loughran and McDonald (2014, p. 1646), which advocates for measuring 10-K readability using file size (in megabytes) over the Fog Index: "10-K file size is exceptionally easy to determine and is not prone to the substantial measurement errors of other textual procedures requiring parsing of the 10-K documents." While it may be the case that file size is easy to compute and is measured without error (i.e., we know the number of megabytes with absolute certainty), the measurement error for which file size measures the theoretical construct—readability—could be substantial and is difficult to assess without experimental data (e.g., Bonsall, Leone, Miller, and Rennekamp 2017).
+
+
+===== PDF page 9 (manuscript p. 7) =====
+
+Compustat data against the true state of corporate headquarters listed on the firm's annual 10-K filing on EDGAR.[^7] We find error rates on the 2019 Compustat file routinely exceed 10% and approach 20%, as one goes back further in time. The notion that more than 100 papers rely on Compustat as a source of corporate headquarters data when the data is prone to extensive errors suggests measurement error bias is pervasive in the literature.
+
+To illustrate the effect of measurement error bias on inferences in the literature, we follow prior research and estimate the "causal effect" of state noncompete laws on voluntary disclosure and earnings management. We begin by showing that measurement error in the noncompete index (attributable to using Compustat state of headquarters) is correlated with firm size, market-to-book ratio, return on assets, leverage, and other common control variables. Thus, our empirical setting matches that contemplated in our simulations—measurement error is correlated with included control variables.
+
+Using the state of headquarters listed on Compustat, we find an index of state noncompete laws computed using the state of headquarters listed on Compustat is negatively related to voluntary disclosure (management forecasts, 8-K filings, and press releases) and positively related to earnings management (intentional restatements).[^8] The results imply a large, economically significant effect of state noncompete laws on these outcome variables. For example, a one standard deviation increase the noncompete index increases the probability of a restatement by 2.54% (where the unconditional mean is 2%). However, when the noncompete index is computed
+
+Footnotes (page 9):
+[^7] This data is available on Josh Lee's website.
+[^8] We use the Garmaise (2011) index of state noncompete laws updated by Ertimur, Rawson, Rogers, and Zechman (2018). For examples of studies using the Garmaise (2011) index as either a control variable or a treatment variable, see among others, Aobdia (2018), Glaeser (2018), Ertimur, Rawson, Rogers, and Zechman (2018), and Chen, Zhang, and Zhou (2018).
+
+
+===== PDF page 10 (manuscript p. 8) =====
+
+using the true state of headquarters, we find that it is unrelated to all four outcomes and that the bias imparted by measurement error is substantial—overstating the effect by four times or more.
+
+Importantly, we find these results are an artifact of the inclusion of firm fixed effects. Using our suggested diagnostic test, we find that the inclusion of firm and year fixed effects absorb over 99% of the variation in the state noncompete index. Consistent with the results of our simulations, we show that this extreme level of absorption magnifies measurement error bias. When firm fixed effects are excluded, we find (1) that the coefficients on the two noncompete indices are similar, suggesting measurement error bias is minimal, and (2) no evidence of a relation between either noncompete index and any of the four outcome variables.
+
+Collectively, we interpret our results as suggesting that measurement error can bias in favor of falsely rejecting a true null hypothesis (i.e., a false positive), that regression models with high-dimensional fixed effects are especially prone to false positives, and that these concerns distort inferences in the literature. We encourage researchers to report results using a variety of measures as their variable of interest and using a variety of fixed effect structures. Triangulating across multiple measures and multiple fixed effect structures reduces the possibility that the totality of results is spurious. Implicit in the notion that triangulation is valuable is the notion that researchers are uncertain of the true data generating process. In such a circumstance, it is prudent to assess robustness of results to different assumptions regarding the data generating process.
+
+At the same time, we encourage reviewers and editors to be open to conflicting results across specifications and to allow authors to explain and examine such conflicts rather than suppress them or operate under the (mistaken) belief that the specification with more fixed effects is more robust. Specifications with more fixed effects are not necessarily "better" or more "robust." If anything, our results suggest the opposite. When fixed effects absorb more than 90% of the
+
+
+===== PDF page 11 (manuscript p. 9) =====
+
+variation in the variable of interest, even minimal measurement error can produce a large bias and lead to a false positive. Conflicting results should be transparently presented and discussed and not hidden from the reader.
+
+2. Theory and simulations
+
+In this section, we provide a brief review of the theoretical effect of measurement error on coefficient bias. The effect of measurement error is briefly discussed in standard econometric texts, including Greene (2003) and Angrist and Pischke (2009). Angrist and Pischke (2009) limit their discussion of measurement error to classical measurement error (i.e., white noise) and the attendant attenuation bias (p. 83–84). Greene (2003) notes that, when variables in the regression model are correlated, then measurement error in a single independent variable—even when the error is uncorrelated with all other variables—can contaminate the coefficients on all variables (p. 84–86). Other work in the statistics literature considers circumstances in which measurement error can bias in favor of rejecting a true null hypothesis. For example, Shadish et al. (2002) explains that, when there are correlations among three or more variables in the regression model (Y, X, and Z), the effect of measurement error in X does not always attenuate the coefficient on X. Similarly, Westfall and Yarkoni (2016) show that measurement error in multiple explanatory variables can lead to false rejection of a true null hypothesis, even when sample sizes are large and reliability is moderate. Perhaps most importantly and relevant for this paper, Loken and Gelman (2017) demonstrate that, if researchers are hunting for a coefficient that is statistically different from zero, measurement error can increase the likelihood of finding results. (See also Burgstahler 1987.)
+
+In the remainder of this section, we provide a brief review of the theoretical effects of measurement error on inferences using three distinct sets of simulations. We use these simulations to develop the intuition for how measurement error can bias in favor of rejecting a true null
+
+
+===== PDF page 12 (manuscript p. 10) =====
+
+hypothesis (i.e., a false positive) and how fixed effects can exacerbate this bias. Throughout all simulations we employ a balanced panel of 100 cross-sectional units, or "firms," and 30 temporal units, or "years." For each simulation, we construct the data generating process, estimate the regression specification, and repeat the process 1,000 times, tabulating the distribution of regression coefficients. The goal of these simulations is to simplify the discussion of measurement error for an accounting audience.
+
+2.1 Classic measurement error in the independent variable of interest
+
+We simulate the classic case of a linear regression with a single independent variable. Specifically, we simulate the following data generating process:
+
+    Y = β1 X,     (1)
+
+where β1 = 1 and X ~ N(0,1). Throughout all of our simulations, we assume the researcher perfectly observes Y but observes a noisy measure of X, which we denote X̂ = X + ε_x, where ε_x ~ N(0, σ^2). Here, σ represents the amount of measurement error in the empirical proxy for the construct of interest. Larger values of σ correspond to more measurement error. We consider three different values of measurement error: σ = 0, σ = 0.1, and σ = 0.5. For each level of measurement error, we estimate the linear regression model in (1) using X̂ as the independent variable. We repeat this process 1,000 times and report the average coefficient (average β̂1) for each level of measurement error in Table 1.
+
+The first row of Table 1 presents the benchmark specification without measurement error and confirms our estimates are unbiased β̂1 = β1 = 1. This serves as a specification and sanity check. The second and third rows of Table 1 add progressively more measurement error. As measurement error increases, Table 1 shows that β̂1 attenuates toward zero. The intuition for this
+
+
+===== PDF page 13 (manuscript p. 11) =====
+
+result is that measurement error in X̂ does not affect the covariance between Y and X̂ but does inflate the variance of X̂. For example, the formula for β̂1 is given by:
+
+    β̂1 = cov(Y,X) / (var(X) + var(ε_x)) = 1 / (1 + σ^2),     (2)
+
+which shows that measurement error affects the regression coefficient only through its effect on the denominator. In this simple setting, measurement error attenuates the coefficient of interest toward the null hypothesis (of zero) and biases against rejecting the null hypothesis.
+
+2.2 Correlation with a control
+
+Next, we allow the measurement error in the variable of interest to be correlated with a control variable. We consider this scenario because it matches how measurement error is often encountered in practice and mirrors the specific empirical setting we consider in our subsequent empirical tests (a setting that is present in over 100 published papers in top accounting and finance journals; see Appendix A).
+
+We assume the true data generating process, which is unknown to the researcher, is as follows:
+
+    Y = β1 X + β2 Z,     (3)
+
+where β1 = 0, and β2 = 1. We assume the variable of interest is X and the researcher observes X with error, X̂ = X + ε_x. Unlike the preceding analysis, we allow the measurement error ε_x to be correlated with Z; that is, ε_x = ρZ + μ. Here, ρ represents the amount of measurement error in X̂ that is correlated with the control variable. We assume the researcher observes a noisy measure of the control, Ẑ = Z + ε_z, and that all variables are drawn from independent and identically
+
+
+===== PDF page 14 (manuscript p. 12) =====
+
+distributed (i.i.d.) standard normal distributions.[^9] We estimate the linear regression model in (3) using the observed values of the variables and progressively add correlated measurement error (ρ = 0, 0.1, 0.5). We repeat this process 1,000 times and report the average coefficients in Table 2.
+
+The first row of Table 2 represents the benchmark case where ρ = 0. Here, β̂1 is unbiased (i.e., β1 = β̂1 = 0), but β̂2 is attenuated.[^10] However the second and third rows illustrate that, as ρ increases, the bias in β̂1 increases, pushing the estimate away from zero. The intuition for this result is that correlated measurement error introduces a correlation between X̂ and Z. Since Z has a causal effect on Y (and is measured with noise), the regression puts nonzero weight on X̂. In other words, as the correlation between Z and measurement error in X̂ increases, the regression will place increasing weight on X̂. Thus, when measurement error in the variable of interest is correlated with a control variable, measurement error does not necessarily attenuate the coefficient.
+
+This example serves to illustrate a setting where measurement error can lead to false positives—a setting that features a control variable correlated with measurement error in the variable of interest. This setting is commonly encountered in practice and mirrors the empirical setting we consider in our subsequent empirical tests: measurement error in the location of corporate headquarters (variable of interest) is correlated with firm attributes that are included as noisy controls.
+
+2.3 Measurement error and fixed effects
+
+Footnotes (page 14):
+[^9] Note that inferences would be stronger if the control variable were omitted from the regression equation. In this case, because the control is correlated with measurement error in the included variable of interest, the omission of the control would create classic omitted variable bias.
+[^10] Recall that there is measurement error in Ẑ, which attenuates the coefficient on Ẑ per the classic attenuation bias described in Section 2.1.
+
+
+===== PDF page 15 (manuscript p. 13) =====
+
+Our next simulation examines how fixed effects interact with measurement error. In particular, we repeat the simulation analysis in Section 2.2 after adding a firm-specific component to the variable of interest. Specifically, we make the additional assumption that the variable of interest includes a firm-specific component, X_{i,t} = x_{i,t} + Σ_{i=1}^{100} θ_i Firm_i, where Firm_i is an indicator variable that equals one for i-th firm and zero otherwise, θ_i is the coefficient on the i-th fixed effect, and x_{i,t} ~ N(0,1) and θ_i ~ N(0,1). As a result, the variable of interest observed by the researcher has three components: (1) a within-firm component (x_{i,t}), (2) a firm-specific component (Σ_{i=1}^{100} θ_i Firm_i), and (3) a measurement error component (i.e., ε_x).
+
+Table 3 shows results from repeating the simulation from Section 2.2 after separately including and excluding firm effects. Columns 1 and 2 (3 and 4) of Table 3 present the results excluding (including) fixed effects. Three results are notable:
+
+(i) The first row of Table 3 represents the benchmark. Results are identical to Table 2: β̂1 is unbiased, and β̂2 is attenuated.
+
+(ii) Similar to Table 2, the second and third rows of Table 3 show that, as progressive amounts of measurement error are added, the bias in β̂1 increases, pushing the estimate away from zero.
+
+(iii) Columns (1) and (3) indicate that bias is larger when fixed effects are included. For example, when ρ = 0.1, the coefficient on β̂1 = 0.016 when firm fixed effects are excluded and β̂1 = 0.025 when they are included. Thus, fixed effects amplify the coefficient bias by ~50%.
+
+Figure 2 generalizes the results in Table 2 to multiple different parameterizations of the simulation and plots the bias in β̂1 for progressively higher levels of measurement error. Figure 2 shows that at every level of measurement error, fixed effects exacerbate the measurement error bias.
+
+
+===== PDF page 16 (manuscript p. 14) =====
+
+The intuition for why fixed effects exacerbate measurement error bias is that including fixed effects in the regression specification sucks out the "good variation" in the variable of interest (i.e., the variation not due to measurement error). As a result, measurement error comprises a greater percentage of the remaining (residual) variation in the variable of interest. To see this, note that the variable of interest has three components X̂ = x_{i,t} + Σ_{i=1}^{100} θ_i Firm_i + ε_x. When fixed effects are excluded from the regression, the proportion of X̂ driven by measurement error is:
+
+    var(ε_x) / var(X̂) = var(ε_x) / var(x_{i,t} + Σ_{i=1}^{100} θ_i Firm_i + ε_x) = var(ε_x) / (2 + var(ε_x)).     (4)
+
+In contrast, when fixed effects are included in the regression and thus partialled out of X̂, the proportion of the remaining variation driven by measurement error is:
+
+    var(ε_x) / var(X̂ − Σ_{i=1}^{100} θ_i Firm_i) = var(ε_x) / (1 + var(ε_x)).     (5)
+
+Note that (5) is larger than (4). For example, when var(ε_x) = 1 and fixed effects are excluded, measurement error accounts for 33% of the variation in the variable of interest (one of three components). However, when fixed effects are included, measurement error accounts for 50% of the variation (one of two remaining components). Hence, the inclusion of fixed effects increases the relative amount of measurement error in the independent variable.
+
+Collectively, we interpret these results as indicating that the common practice of including high-dimensional fixed effects can "throw the baby out with the bath water," which will make the regression specifications more susceptible to the measurement error biases we document—and exacerbate the likelihood of false positives. While the inclusion of fixed effects may initially seem sensible, they can nonetheless lead the researcher to spuriously estimate a causal effect when none
+
+
+===== PDF page 17 (manuscript p. 15) =====
+
+exists. We echo the sentiments of Angrist and Pischke (2009): "At a minimum, therefore, it's important to avoid overly strong claims when interpreting fixed effects estimates."[^11]
+
+2.3.1 Fixed effect absorption
+
+An interesting question that arises in this context is whether the structure of the fixed effects matter (i.e., number of observations per effect, number of effects, and nested effects). That is, researchers might be trying to decide between including year effects, industry effects, firm effects, manager effects, or all four effects simultaneously (e.g., Armstrong et al. 2019). In our context, the structure of the fixed effects per se does not matter—what matters is the amount of variation that they absorb in the independent variable of interest (i.e., var(Σ_{i=1}^{100} θ_i Firm_i) / var(X)). In our earlier simulation in Section 2.3, we implicitly assumed an absorption rate of 50% (i.e., 50% of the variation in X was driven by fixed effects). Empirically, however, the absorption rate likely varies by setting. In some settings, fixed effects might absorb only 10% of the variation in the variable of interest, but in others they might account for upward of 99% of the variation in the variable of interest (e.g., Armstrong et al. 2022; Donelson et al. 2022). Indeed, in Section 3, we find the common practice of including both firm and year effects absorbs upward of 99.4% of the variation in the independent variable of interest, the noncompete index.
+
+To examine how measurement error bias increases with the absorption rate, we make two changes to the simulation in Section 2.3. First, we assume x_{i,t} is distributed N(0, 2 − a). Second, we assume θ_i is distributed N(0, a). As a result, the absorption rate is given by the expression
+
+Footnotes (page 17):
+[^11] For readers interested in a more detailed treatment of the various strengths and weaknesses of fixed effects, see the following literature: (i) Angrist and Pischke (2009) discuss issues when both fixed effects and lag values of the dependent variable are included in the same model; (ii) Grieser and Hadlock (2019) discuss the strict exogeneity assumption of fixed effects; (iii) Berg et al. (2021) discuss how fixed effects exacerbate coefficient bias when seeking to estimate spillover effects; and (iv) Whited et al. (2022) discuss fixed effects in the more general context of the "bad controls" problem discussed by Angrist and Pischke (2009).
+
+
+===== PDF page 18 (manuscript p. 16) =====
+
+var(Σ_{i=1}^{100} θ_i Firm_i) / var(X) = a/2, where 0 < a < 2. Thus, high levels of a indicate greater levels of absorption, with a/2 representing the fraction of variation absorbed.
+
+Table 4 reports results from repeating the simulation in Section 2.3 for absorption rates of 10%, 50%, and 90% (which comports to a = 0.2, 1, and 1.8, respectively). Moving across the three columns, we see that, for every nonzero level of measurement error, the bias in β̂1 increases with the amount of variation absorbed by the fixed effects. (Recall that true β1 = 0.) Figure 3 plots the bias and illustrates how, ceteris paribus, greater fixed effect absorption implies greater measurement error bias. This shows that measurement error bias increases as fixed effects absorb more variation in the independent variable.
+
+The intuition for this result generalizes the intuition from Section 2.2. As the absorption rate increases, fixed effects remove increasing amounts of variation from the variable of interest, leaving proportionately more measurement error. To see this, note that we can rewrite the expression for the amount of measurement error in the variable of interest in the presence of fixed effects (i.e., equation (5)) as:
+
+    var(ε_x) / var(X̂ − Σ_{i=1}^{100} θ_i Firm_i) = var(ε_x) / (2 − a + var(ε_x)).     (6)
+
+As a asymptotically approaches zero (i.e., fixed effects absorb 0% of the variation in X), the expression converges to that given by equation (4). Fixed effects will not exacerbate measurement error bias. However, as a asymptotically approaches two (i.e., fixed effects absorb 100% of the variation in X), the expression converges to 1. In this circumstance, measurement error will (asymptotically) account for 100% of the remaining variation in X̂, leading to extreme levels of bias.
+
+2.3.2 False positives
+
+
+===== PDF page 19 (manuscript p. 17) =====
+
+Thus far, our analysis has focused on bias in the estimated coefficient. Next, we examine how the bias would affect inferences regarding statistical significance. In our setting, measurement error bias should increase the rate of false positives—where a "false positive" is a researcher rejecting the null hypothesis that the coefficient is zero, when the null is in fact true. In the absence of bias, the rate of false positives is determined by the level of statistical significance used in the tests. For example, at a 5% two-tailed level of statistical significance, only 5% of results should be false positives.
+
+To examine how measurement error bias affects the rate of false positives, we tabulate the fraction of times in the 1,000 iterations of the simulation in Table 4, that we reject the (true) null hypothesis that β1 = 0. These fractions represent the percentage of the simulations where the bias in β̂1 was so large that it falls outside the 95% confidence interval. Because the bias is unbounded but false positive rates are bounded at 100%, above a threshold level of bias (i.e., a certain level of measurement error and absorption), the false positive rate will plateau at 100%.
+
+Table 5 presents false positive rates, using a two-tailed 5% level of statistical significance. The first row of Table 5 presents the benchmark and confirms our tests are correctly specified. Table 5 shows that, for every nonzero level of measurement error (ρ > 0), either an increase in the absorption rate or an increase in measurement error increases the rate of false positives. The results are striking. At a modest level of measurement error (ρ = 0.1), measurement error bias increases the false positive rate from 5% to 60%, and the inclusion of fixed effects that absorb 90% of the variation in the variable of interest further magnifies the false positive rate to 94%. Figure 4 graphically illustrates these results for various levels of measurement error and fixed effect absorption. We emphasize: the results suggest that with extreme levels of fixed effect absorption
+
+
+===== PDF page 20 (manuscript p. 18) =====
+
+and extreme levels of measurement error, researchers are all but guaranteed to falsely reject a true null hypothesis (i.e., false rejection rates = 100%)!
+
+These findings are concerning and suggest the possibility that many of the results in the literature could be spurious. The combination of measurement error and fixed effects with high absorption levels could be driving many of these results in the literature, giving rise to a false impression of a causal effect when—in truth—no such effect exists (Ohlson 2021).[^12] In the next section, we conclusively demonstrate this concern is real. We replicate prior work and show that measurement error in the state of corporate headquarters combined with high-dimensional fixed effects that absorb over 99% of the variation in the variable of interest gives the (false) impression that state noncompete laws cause voluntary disclosure and earnings management.
+
+2.3.3 Diagnostic tests
+
+The preceding analysis suggests that the combination of measurement error and high levels of fixed absorption can generate false positives. Fortunately, the results also suggest a simple diagnostic tool researchers can use to assess the amount of variation in the independent variable of interest that is absorbed by a particular set of fixed effects: the R-squared from a regression of the independent variable of interest on the fixed effect structure. The R-squared from this regression is an estimate of the absorption rate. It indicates the fraction of variation in the independent variable that is removed, or absorbed, by the fixed effects when they are included as a control variable. While we cannot offer a definitive answer on what absorption rate is empirically acceptable, we suggest extreme caution in circumstances when fixed effects absorb more than 90% of the variation in the independent variable of interest.
+
+Footnotes (page 20):
+[^12] See Donelson et al. (2022) for an application of this point in the context of universal demand laws.
+
+
+===== PDF page 21 (manuscript p. 19) =====
+
+More to the point, we encourage researchers to report results across a variety of fixed effect structures, including specifications that exclude fixed effects altogether. The common practice of adding more and more dimensions of fixed effects is not a panacea and can actually generate false positives. Thus, more fixed effects are not necessarily "better", and we caution against the notion that more dimensions of fixed effects means the regression specification is somehow more robust. If anything, our results suggest the opposite. When fixed effects absorb more than 90% of the variation in the variable of interest, even minimal measurement error can produce a large bias and lead to a false positive.
+
+3. Empirical analysis
+
+In this section, we provide a practical illustration of how measurement error can affect inferences in the literature. To do so, we examine a popular quasi-natural experimental setting where we know the measurement error in the treatment variable. Specifically, we use data on the state of corporate headquarters from Compustat to estimate the "causal effect" of state noncompete laws on voluntary disclosure and earnings management. We then benchmark these results against those obtained from using the true state of corporate headquarters listed on the firm's annual 10-K filing.
+
+3.1 Data on the location of corporate headquarters
+
+A large literature exploits variation in state of corporate headquarters to estimate the causal effects of state regulations and taxes. Appendix A catalogs more than 100 papers in top journals across accounting and finance that use the state of corporate headquarters in their analyses. Of these papers, approximately 80% obtain data on the state of corporate headquarters from Compustat. However, Compustat backfills all observations with the current location of the firm's
+
+
+===== PDF page 22 (manuscript p. 20) =====
+
+headquarters. For example, if a firm moves its headquarters from Texas to California in 2019, Compustat codes California as the state of headquarters in 2019 and in all prior years (e.g., Heider and Ljungqvist 2015; Jennings, Lee, and Matsumoto 2017). Thus, this setting provides a unique opportunity to study the effect of measurement error on inferences in the literature, because we can directly observe the firm's true state of headquarters listed on the front page of its annual 10-K filing. Thus, we can compare inferences based on the Compustat headquarters location data, which contains error, to inferences based on the true headquarters location listed in the annual 10-K filing.
+
+The sample used in our analysis spans 1996 to 2013, the period for which we have data on state noncompete laws. To be included in the sample, we require the firm appears in CRSP/Compustat and has nonmissing market value of equity, total assets, total liabilities, long-term debt, and income before extraordinary items. The resulting sample consists of 73,178 firm-years. Column (1) of Table 6 shows the number of firms each year in the sample. Column (2) reports the fraction of observations where the state of headquarters listed on the 2019 Compustat file differs from that on the firm's 10-K filing.
+
+Table 6 shows that the error rates in Compustat headquarters data routinely exceed 10% per year. In addition, consistent with significant backfilling, Table 6 shows that the error rates monotonically decline from 18.9% in 1996 to 4.8% in 2013. The notion that more than 80 papers rely on Compustat as a source of corporate headquarters data when such data are prone to extensive errors suggests measurement error is pervasive in the literature. Beyond Compustat and the 10-K, Appendix A suggests there are two other sources of data on headquarters location in the literature: Heider and Ljungqvist (2015) and the SEC header file. These data sources are used relatively
+
+
+===== PDF page 23 (manuscript p. 21) =====
+
+infrequently (<5% of papers) and occasionally misapplied. We discuss them and their (mis)application in Appendix B.
+
+3.2 State noncompete laws
+
+Having documented substantial error in Compustat headquarters data, we next examine the effect of this error on inferences as it relates to state noncompete laws. Following prior literature, we use the state-level index of noncompete laws developed by Garmaise (2011) and extended by Ertimur, Rawson, Rogers, and Zechman (2018). This index ranges from 0 to 9, with 0 (9) representing low (high) enforceability and varies over time and across states, which facilitates the sort of staggered adoption design commonly seen in quasi-experimental settings. As is customary in the literature, we assign the value of the index to firm-years based on the state of headquarters. If the state of headquarters is measured with error, then the corresponding value of the noncompete index will likely also be measured with error. We calculate two noncompete indices, NonCompete^ is the noncompete index calculated using the Compustat headquarters location, and NonCompete* is the noncompete index calculated using the true headquarters location from the firm's 10-K.
+
+We estimate the relation between these two indices and measures of voluntary disclosure and earnings management. We measure voluntary disclosure using the number of management forecasts issued during the year, Forecast, the number of 8Ks filed during the year, 8KFiling, and the number of firm-initiated press releases during the year, PressRelease. We measure earnings management using an indicator variable equal to one if financial results for that year were subsequently restated as a result of fraud, misrepresentation, or an SEC investigation, Restate (e.g., Hennes, Leone, and Miller 2008; Armstrong, Larcker, Ormazabal, and Taylor 2013).[^13] Data on
+
+Footnotes (page 23):
+[^13] We selected these measures from among a variety of others, because they are simple, standard, and entail fewer "researcher degrees of freedom" (Loken and Gelman 2017). For example, there are a myriad of accruals models we [footnote continues on page 24] could choose from, but it is well known that inferences in the literature are often sensitive to the choice of accrual model (e.g., Armstrong et al. 2022).
+
+
+===== PDF page 24 (manuscript p. 22) =====
+
+management forecasts (8K filings) comes from IBES (EDGAR) and spans 1996–2013, data on press releases comes from RavenPack and spans 2004–2013, and data on restatements comes from Audit Analytics and spans 2000–2013.
+
+Table 7 provides descriptive statistics for the variables used in our analysis. We find that on average firms tend to have three management forecasts per year (mean Forecast = 2.97), eight 8-K filings during the year (mean 8KFiling = 7.59), and nineteen press releases during the year (mean PressRelease = 18.52). We also find that 2% of firms restate their financials due to misrepresentation (mean Restate = 0.02).
+
+In Table 8, we compute the measurement error in the noncompete index as a result of using the wrong state of headquarters (Error = NonCompete^ − NonCompete*) and examine its correlation with common control variables. Correlation between measurement error in the variable of interest and control variables is the scenario we simulated in Sections 2.2. and 2.3. Table 8 indicates that the measurement error in our variable of interest is negatively correlated with Size, Roa, and NumEst and positively correlated with Mtb. All variables are defined in Table 7.
+
+To estimate the effect of measurement error on inferences, we formally test for a relation between state noncompete laws and our four outcome variables by estimating the following regression specification:
+
+    Outcome_{i,t} = β NonCompete_{i,t} + γ Controls_{i,t} + φ Firm_i + ω Year_t + ε_{i,t},     (7)
+
+where Outcome is either Forecast, 8KFiling, PressRelease, or Restate; NonCompete is either NonCompete^ or NonCompete*; Controls is a vector of control variables commonly used in prior research, including firm size (Size), the market-to-book ratio (Mtb), leverage (Leverage), operating
+
+(The continuation of footnote 13 printed at the bottom of this page is included with footnote 13 under page 23.)
+
+
+===== PDF page 25 (manuscript p. 23) =====
+
+performance (Roa), and analyst and institutional investor coverage (NumEst and NumInst, respectively); Firm is a vector of firm fixed effects; and Year is a vector of year fixed effects. Based on prior research that noncompete laws are associated with lower levels of voluntary disclosure and more earnings management (e.g., Aobdia, 2018; Chen, Zhang, Zhou, 2018), we predict β < 0, when the dependent variable is either Forecast, 8KFiling, or PressRelease, and β > 0, when the dependent variable is Restate. Throughout our analysis, we estimate linear specifications and cluster standard errors by firm.[^14]
+
+Table 9 presents results from estimating equation (7). Consistent with the predictions of prior work, columns (1), (3), (5), and (7) show that the noncompete index computed using Compustat headquarters data is negatively related to management forecasts, 8-K filings, and press releases (t-stats of –2.82, –2.19, –2.02) and positively related to restatements (t-stat of 2.02). In addition, the coefficients imply an economically significant effect of noncompete laws on these outcome variables. For example, a one standard deviation increase in NonCompete^ (std. dev of 2.31) increases the probability of a restatement by 2.54%, where the unconditional probability of restatement is 2%. In stark contrast to these results, columns (2), (4), (6), and (8) show that the noncompete index is unrelated to all four outcomes when it is calculated using the true state of headquarters (t-stats of –0.44, –0.22, 0.03, and 1.01). For each dependent variable, we can calculate the magnitude of the bias as the absolute value of the difference between the coefficients on
+
+Footnotes (page 25):
+[^14] We do not use the logistics/probit regression due to the "incidental parameters problem" associated with fixed effects. Specifically, Arellano and Hahn (2007) suggest that nonlinear maximum likelihood models can be inconsistent and biased when fixed effects are included. Avoiding maximum likelihood models allows us to pin the bias introduced by the fixed effects to measurement error rather than the "incidental parameters problem." Using linear models with discrete outcome variables is common practice in accounting (e.g., Guay et al., 2016).
+
+
+===== PDF page 26 (manuscript p. 24) =====
+
+NonCompete^ and NonCompete*. In this setting, the magnitude of the bias imparted by measurement error is substantial—over four times the true effect.[^15]
+
+These findings illustrate that had the researchers used the state of headquarters listed on Compustat, they would have documented a significant "causal effect" of noncompete laws on management forecasts, 8-K filings, press releases, and restatements—potentially leading to a publication in a top journal. Alternatively, had the researcher used the true state of headquarters, they would have found no evidence of an effect, and the study would likely not have been published. This example nicely illustrates how publication incentives produce a subtle and unintentional bias in the literature toward noisy measures. See Loken and Gelman (2017) for more discussion of this point.
+
+3.3 State noncompete laws and absorption rates
+
+In estimating equation (7), we followed standard practice in the literature and included firm and year fixed effects (e.g., deHaan 2020). However, the simulation evidence in Section 2.3 suggests firm fixed effects can exacerbate measurement error bias and lead researchers to spuriously estimate a causal effect when none exists. This opens the door to the possibility that it is the combination of both (i) measurement error and (ii) firm effects that caused the "false positive" in Table 9. To investigate this possibility, we repeat the analysis in Table 9 after substituting a variety of fixed effect structures. We consider four structures: year effects, industry and year effects, industry×year effects, and firm and year effects. For each structure, we also compute and report the fixed effect absorption rate, that is, the R-squared from a regression of NonCompete^ on the specific fixed effect structure. We report the results in Table 10.
+
+Footnotes (page 26):
+[^15] For Restate, |0.011 – 0.002| / 0.002 = 4.5.
+
+
+===== PDF page 27 (manuscript p. 25) =====
+
+In Panel A of Table 10, we report the results using the four fixed effects structures with Forecast as the dependent variable. The column headings of Panel A indicate the absorption rate for year effects is 0.05%; industry and year fixed effects is 3.62%; industry×year fixed effects is 3.72%; and firm and year effects is 99.49%. The notion that firm and year effects absorb 99.49% of the variation in the variable of interest is striking. This is an even higher level of absorption than contemplated in our simulations.
+
+Notably, Panel A shows that it is only when firm and year fixed effects are included that the coefficient on NonCompete^ becomes significant at the 1% level (Column (7)). There is no evidence of a relation between NonCompete^ and the dependent variable when other fixed effect structures are used. Panels B through D show similar results for 8KFiling, PressRelease, and Restate as the dependent variables. Across all specifications, we find no evidence of a relation between mismeasured state noncompete laws and any of our outcome variables when only year fixed effects are included, industry and year fixed effect are included, or industry×year fixed effects are included. It is only when the absorption rate significantly increases (i.e., when firm and year fixed effects are included) that we find a relation between mismeasured noncompete laws and all four outcome variables. Thus, the evidence in Table 10 shows it is the combination of measurement error and high-levels of fixed absorption that cause the "false positives" in this setting.
+
+4. Conclusion
+
+We show theoretically and empirically that measurement error can bias in favor of falsely rejecting a true null hypothesis (i.e., a false positive) and that regression models with high-dimensional fixed effects are especially prone to false positives. Collectively, we interpret the
+
+
+===== PDF page 28 (manuscript p. 26) =====
+
+results as suggesting that (i) measurement error does not always bias against finding results and can lead researchers to spuriously estimate a causal effect when none exists, (ii) that the inclusion of high-dimensional fixed effects can exacerbate measurement error bias and increase the likelihood of a false positive, and (iii) that measurement error pervades the accounting literature and in practice can produce the appearance of large causal effects when none exist (Ohlson 2021).
+
+We provide researchers with a simple diagnostic tool to assess the possibility that the combination of measurement error and high-dimensional fixed effects might give rise to a false positive: the R-squared from a regression of the independent variable of interest on the fixed effect structure. This statistic measures the fraction of variation in the independent variable that is removed, or absorbed, by the fixed effects when they are included as control variables. While we cannot offer a definitive answer on what absorption rate is empirically acceptable, we suggest extreme caution in circumstances when the variable of interest is measured with error and fixed effects absorb more than 90% of the variation in the independent variable of interest.
+
+Finally, we encourage researchers to report results using a variety of measures as their variable of interest and using a variety of fixed effect structures. Triangulating across multiple measures and multiple fixed effect structures reduces the possibility that the totality of results is spurious. At the same time, we encourage reviewers and editors to be open to conflicting results across specifications and to allow authors to explain and examine such conflicts rather than suppress them or operate under the (mistaken) belief that the specification with more fixed effects is more robust. Specifications with more fixed effects are not necessarily "better" or more "robust." If anything, our results suggest the opposite. When fixed effects absorb more than 90% of the variation in the variable of interest, even minimal measurement error can produce a large bias and lead to a false positive.
+
+
+===== PDF page 29 (manuscript p. 27) =====
+
+References
+
+Angrist, J. D., and Pischke, J. 2009. Mostly harmless econometrics: An empiricist's companion. Princeton: Princeton University Press.
+Aobdia, D. 2018. Employee mobility, noncompete agreements, product-market competition, and company disclosure. Review of Accounting Studies 23(1): 296-346.
+Arellano, M. and Hahn, J., 2007. Understanding bias in nonlinear panel models: some recent developments. Econometric Society Monographs 43: 381.
+Armstrong, C. S., Glaeser, S., Huang, S. and Taylor, D.J. 2019. The economics of managerial taxes and corporate risk-taking. The Accounting Review 94(1): 1-24.
+Armstrong, C. S., Larcker, D. F., Ormazabal, G., and Taylor, D. J. 2013. The relation between equity incentives and misreporting: The role of risk-taking incentives. Journal of Financial Economics 109(2): 327-350.
+Armstrong, C., Kepler, J. D., Samuels, D., and Taylor, D. 2022. Causality redux: The evolution of empirical methods in accounting research and the growth of quasi-experiments. Journal of Accounting and Economics 74(2-3): 101521.
+Barth, M. E. 1991. Relative measurement errors among alternative pension asset and liability measures. The Accounting Review 66(3): 433-463.
+Berg, T., Reisinger, M., and Streitz, D. 2021. Spillover effects in empirical corporate finance. Journal of Financial Economics 142(3): 1109-1127.
+Berkman, H., and Truong, C. 2009. Event day 0? After-hours earnings announcements. Journal of Accounting Research 47(1): 71-103.
+Bertomeu, J., Beyer, A., and Taylor, D. J. 2016. From casual to causal inference in accounting research: The need for theoretical foundations. Foundations and Trends (R) in Accounting 10(2-4): 262-313.
+Bonsall IV, S. B., Leone, A. J., Miller, B. P., and Rennekamp, K. 2017. A plain English measure of financial reporting readability. Journal of Accounting and Economics 63(2-3): 329-357.
+Burgstahler, D. 1987. Inference from empirical research. The Accounting Review 62(1): 203-214.
+Chen, T. Y., Zhang, G., and Zhou, Y. 2018. Enforceability of non-compete covenants, discretionary investments, and financial reporting practices: Evidence from a natural experiment. Journal of Accounting and Economics 65(1): 41-60.
+Christie, A. A. 1987. On cross-sectional analysis in accounting research. Journal of Accounting and Economics 9(3): 231-258.
+Collins, D.W., Kothari, S.P., Shanken, J. and Sloan, R.G. 1994. Lack of timeliness and noise as explanations for the low contemporaneous return-earnings association. Journal of Accounting and Economics 18(3): 289-324.
+Correia, S. 2015. Singletons, cluster-robust standard errors and fixed effects: A bad mix. Working Paper.
+deHaan, E. 2020. Practical guidance on using and interpreting fixed effects models. Working Paper.
+Donelson, D. C., Kettell, L., McInnis, J., and Toynbee, S. 2022. The need to validate exogenous shocks: Shareholder derivative litigation, universal demand laws and firm behavior. Journal of Accounting and Economics 73(1): 101427.
+
+
+===== PDF page 30 (manuscript p. 28) =====
+
+Ertimur, Y., Rawson, C., Rogers, J.L. and Zechman, S.L. 2018. Bridging the gap: Evidence from externally hired CEOs. Journal of Accounting Research 56(2): 521-579.
+Garmaise, M.J., 2011. Ties that truly bind: Noncompetition agreements, executive compensation, and firm investment. The Journal of Law, Economics, and Organization 27(2): 376-425.
+Glaeser, S. 2018. The effects of proprietary information on corporate disclosure and transparency: Evidence from trade secrets. Journal of Accounting and Economics 66(1): 163-193.
+Gow, I.D., Larcker, D.F. and Reiss, P.C. 2016. Causal inference in accounting research. Journal of Accounting Research 54(2): 477-523.
+Greene, W. H. 2003. Econometric analysis. New Jersey: Pearson Education, Inc.
+Grieser, W. and Hadlock, C., 2019. Panel-data estimation in finance: testable assumptions and parameter (in) consistency. Journal of Financial and Quantitative Analysis 54(1): 1-29.
+Griliches, Z., and Hausman, J. A. 1986. Errors in variables in panel data. Journal of Econometrics 31(1): 93-118.
+Guay, W., Samuels, D. and Taylor, D., 2016. Guiding through the fog: Financial statement complexity and voluntary disclosure. Journal of Accounting and Economics 62(2-3): 234-269.
+Hanlon, M., Verdi, R. S., and Yost, B. P. 2021. CEO tax effects on acquisition structure and value. The Accounting Review 96(2): 333-363.
+Heider, F., and Ljungqvist, A. 2015. As certain as debt and taxes: Estimating the tax sensitivity of leverage from state tax changes. Journal of Financial Economics 118(3): 684-712.
+Hennes, K. M., Leone, A. J., and Miller, B. P. 2008. The importance of distinguishing errors from irregularities in restatement research: The case of restatements and CEO/CFO turnover. The Accounting Review 83(6): 1487-1519.
+Jennings, J., Lee, J., and Matsumoto, D. A. 2017. The effect of industry co-location on analysts' information acquisition costs. The Accounting Review 92(6): 103-127.
+Khan, M., Serafeim, G., and Yoon, A. 2016. Corporate sustainability: First evidence on materiality. The Accounting Review 91(6): 1697-1724.
+Kothari, S.P. 2001. Capital markets research in accounting. Journal of Accounting and Economics 31(1-3): 105-231.
+Lai, S., Li, Z., and Yang, Y. 2020. East, West, home's best: Do local CEOs behave less myopically. The Accounting Review 95(2): 227-255.
+Larcker, D. F., Richardson, S. A., and Tuna, I. R. 2007. Corporate governance, accounting outcomes, and organizational performance. The Accounting Review 82(4): 963-1008.
+Loken, E., and Gelman, A. 2017. Measurement error and the replication crisis. Science 355(6325): 584-585.
+Loughran, T., and McDonald, B. 2014. Measuring readability in financial disclosures. The Journal of Finance 69(4): 1643-1671.
+Ohlson, J. A. 2021. Researchers' data analysis choices: an excess of false positives?. Review of Accounting Studies.
+Payne, J. L., and Thomas, W. B. 2003. The implications of using stock-split adjusted I/B/E/S data in empirical research. The Accounting Review 78(4): 1049-1067.
+Pischke, S., 2000. Lecture Notes on Measurement Error. Available at https://econ.lse.ac.uk/staff/spischke/ec524/merr.pdf
+
+
+===== PDF page 31 (manuscript p. 29) =====
+
+Shadish, W., Cook, T. D., and Campbell, D. T. 2002. Experimental and quasi-experimental designs for generalized causal inference. Boston: Houghton Mifflin.
+Westfall, J., and Yarkoni, T. 2016. Statistically controlling for confounding constructs is harder than you think. PloS ONE 11(3): 1-22.
+Whited, R. L., Swanquist, Q. T., Shipman, J. E., and Moon Jr, J. R. 2022. Out of control: The (over) use of controls in accounting research. The Accounting Review 97(3): 395-413.
+
+
+===== PDF page 32 (manuscript p. 30) =====
+
+[FIGURE 1: Discussions of measurement error over time. Panel A. Discussions of quasi-natural experimental designs in published papers; Panel B. Percentage of papers with quasi-natural experimental design that discuss omitted variables and measurement error. (includes the figure note) -> figures/figure-01-measurement-error-discussions-over-time-121226.png]
+
+
+===== PDF page 33 (manuscript p. 31) =====
+
+[FIGURE 2: Measurement error and fixed effects. (includes the figure note) -> figures/figure-02-measurement-error-fixed-effects-121226.png]
+
+[FIGURE 3: Measurement error and fixed effects absorption rates. (includes the figure note) -> figures/figure-03-fixed-effects-absorption-rates-121226.png]
+
+
+===== PDF page 34 (manuscript p. 32) =====
+
+[FIGURE 4: Measurement error, fixed effects, and false positives. (includes the figure note) -> figures/figure-04-false-positives-121226.png]
+
+
+===== PDF page 35 (manuscript p. 33) =====
+
+[TABLE 1: Classic measurement error. (includes the table note) -> figures/table-01-classic-measurement-error-121226.png]
+
+[TABLE 2: Correlated measurement error. (includes the table note) -> figures/table-02-correlated-measurement-error-121226.png]
+
+
+===== PDF page 36 (manuscript p. 34) =====
+
+[TABLE 3: Measurement error and fixed effects. (includes the table note) -> figures/table-03-measurement-error-fixed-effects-121226.png]
+
+
+===== PDF page 37 (manuscript p. 35) =====
+
+[TABLE 4: Measurement error and fixed effect absorption rates. (includes the table note) -> figures/table-04-fixed-effect-absorption-rates-121226.png]
+
+[TABLE 5: Measurement error, fixed effects, and false positives. (includes the table note) -> figures/table-05-false-positives-121226.png]
+
+
+===== PDF page 38 (manuscript p. 36) =====
+
+[TABLE 6: Measurement error in the literature: error rates in Compustat headquarter data. (includes the table note) -> figures/table-06-compustat-headquarters-error-rates-121226.png]
+
+
+===== PDF page 39 (manuscript p. 37) =====
+
+[TABLE 7: Measurement error in the literature: descriptive statistics. (includes the table note) -> figures/table-07-descriptive-statistics-121226.png]
+
+
+===== PDF page 40 (manuscript p. 38) =====
+
+[TABLE 8: Measurement error in the literature: measurement error correlations. (includes the table note) -> figures/table-08-measurement-error-correlations-121226.png]
+
+
+===== PDF page 41 (manuscript p. 39, landscape page) =====
+
+[TABLE 9: Measurement error in the literature: noncompete agreements and disclosure. (part 1 of 2, the table itself; the note is on page 42) -> figures/table-09-noncompete-disclosure-part1-121226.png]
+
+
+===== PDF page 42 (manuscript p. 40, landscape page) =====
+
+[TABLE 9 (note): Measurement error in the literature: noncompete agreements and disclosure. (part 2 of 2, the table note) -> figures/table-09-noncompete-disclosure-part2-121226.png]
+
+
+===== PDF page 43 (manuscript p. 41, landscape page) =====
+
+[TABLE 10: Measurement error in the literature: the role of high dimensional fixed effects. Panel A. Management forecasts. -> figures/table-10-high-dimensional-fixed-effects-panel-a-121226.png]
+
+
+===== PDF page 44 (manuscript p. 42, landscape page) =====
+
+[TABLE 10 (cont'd): Panel B. 8-K filings. -> figures/table-10-high-dimensional-fixed-effects-panel-b-121226.png]
+
+
+===== PDF page 45 (manuscript p. 43, landscape page) =====
+
+[TABLE 10 (cont'd): Panel C. Press releases. -> figures/table-10-high-dimensional-fixed-effects-panel-c-121226.png]
+
+
+===== PDF page 46 (manuscript p. 44, landscape page) =====
+
+[TABLE 10 (cont'd): Panel D. Restatements. (includes the table note) -> figures/table-10-high-dimensional-fixed-effects-panel-d-121226.png]
+
+
+===== PDF page 47 (manuscript p. 45) =====
+
+Appendix A. Data on corporate headquarters locations
+
+[APPENDIX A TABLE: Data on corporate headquarters locations (list of 103 prior studies grouped by data source: Compustat 82 of 103; 10-K 10 of 103; SEC Header 5 of 103; HL 6 of 103), with the table note. -> figures/table-11-appendix-a-headquarters-data-sources-121226.png]
+(Note: the PDF does not number this table; the file is numbered table-11 only to keep the reading order of all tables in this folder.)
+
+
+===== PDF page 48 (manuscript p. 46) =====
+
+References for appendix A
+
+Alexander, C. R., Bauguess, S. W., Bernile, G., Lee, Y. H. A., and Marietta-Westberg, J. 2013. Economic effects of SOX Section 404 compliance: A corporate insider perspective. Journal of Accounting and Economics 56(2-3): 267-290.
+Ali, A., Li, N. and Zhang, W. 2019. Restrictions on managers' outside employment opportunities and asymmetric disclosure of bad versus good news. The Accounting Review 94(5): 1-25.
+Aobdia, D. 2015. Proprietary information spillovers and supplier choice: Evidence from auditors. Review of Accounting Studies 20(4): 1504-1539.
+Aobdia, D. 2018. Employee mobility, noncompete agreements, product-market competition, and company disclosure. Review of Accounting Studies 23(1): 296-346.
+Armstrong, C. S., Balakrishnan, K., and Cohen, D. 2012. Corporate governance and the information environment: Evidence from state antitakeover laws. Journal of Accounting and Economics 53(1-2): 185-204.
+Armstrong, C.S., Glaeser, S., Huang, S. and Taylor, D.J. 2019. The economics of managerial taxes and corporate risk-taking. The Accounting Review 94(1): 1-24.
+Asker, J., Farre-Mensa, J., and Ljungqvist, A. 2015. Corporate investment and stock market listing: A puzzle?. The Review of Financial Studies 28(2): 342-390.
+Ayers, B.C., Ramalingegowda, S. and Yeung, P.E. 2011. Hometown advantage: The effects of monitoring institution location on financial reporting discretion. Journal of Accounting and Economics 52(1): 41-61.
+Balakrishnan, K., Core, J. E., and Verdi, R. S. 2014. The relation between reporting quality and financing and investment: Evidence from changes in financing capacity. Journal of Accounting Research 52(1): 1-36.
+Baloria, V. P., and Heese, J. 2018. The effects of media slant on firm behavior. Journal of Financial Economics 129(1): 184-202.
+Barzuza, M., and Smith, D. C. 2014. What happens in Nevada? Self-selecting into lax law. The Review of Financial Studies 27(12): 3593-3627.
+Belo, F., Gala, V. D., and Li, J. 2013. Government spending, political cycles, and the cross section of stock returns. Journal of Financial Economics 107(2): 305-324.
+Bernile, G., Bhagwat, V., and Yonker, S. 2018. Board diversity, firm risk, and corporate policies. Journal of Financial Economics 127(3): 588-612.
+Bharath, S. T., Dahiya, S., Saunders, A., and Srinivasan, A. 2011. Lending relationships and loan contract terms. The Review of Financial Studies 24(4): 1141-1203.
+Bourveau, T., Lou, Y., and Wang, R. 2018. Shareholder litigation and corporate disclosure: Evidence from derivative lawsuits. Journal of Accounting Research 56(3): 797-842.
+Brown, J. R., Ivković, Z., Smith, P. A., and Weisbenner, S. 2008. Neighbors matter: Causal community effects and stock market participation. The Journal of Finance 63(3): 1509-1531.
+Brown, N. C., Stice, H., and White, R. M. 2015. Mobile communication and local information flow: Evidence from distracted driving laws. Journal of Accounting Research 53(2): 275-329.
+Brown, S. V., and Knechel, W. R. 2016. Auditor–client compatibility and audit firm selection. Journal of Accounting Research 54(3): 725-775.
+Bushee, B. J., and Miller, G. S. 2012. Investor relations, firm visibility, and investor following. The Accounting Review 87(3): 867-897.
+Bushee, B. J., Gerakos, J., and Lee, L. F. 2018. Corporate jets and private meetings with investors. Journal of Accounting and Economics 65(2-3): 358-379.
+Bushman, R. M., and Wittenberg-Moerman, R. 2012. The role of bank reputation in "certifying" future performance implications of borrowers' accounting numbers. Journal of Accounting Research 50(4): 883-930.
+Bushman, R. M., Davidson, R. H., Dey, A., and Smith, A. 2018. Bank CEO materialism: Risk controls, culture and tail risk. Journal of Accounting and Economics 65(1): 191-220.
+Cadman, B., and Sunder, J. 2014. Investor horizon and CEO horizon incentives. The Accounting Review 89(4): 1299-1328.
+Cain, M. D., McKeon, S. B., and Solomon, S. D. 2017. Do takeover laws matter? Evidence from five decades of hostile takeovers. Journal of Financial Economics 124(3): 464-485.
+Call, A. C., Kedia, S., and Rajgopal, S. 2016. Rank and file employees and the discovery of misreporting: The role of stock options. Journal of Accounting and Economics 62(2-3): 277-300.
+
+
+===== PDF page 49 (manuscript p. 47) =====
+
+Call, A. C., Campbell, J. L., Dhaliwal, D. S., and Moon Jr, J. R. 2017. Employee quality and financial reporting outcomes. Journal of Accounting and Economics 64(1): 123-149.
+Carter, M. E., Franco, F., and Tuna, İ. 2019. Matching premiums in the executive labor market. The Accounting Review 94(6): 109-136.
+Carvalho, D. 2018. How do financing constraints affect firms' equity volatility?. The Journal of Finance 73(3): 1139-1182.
+Chang, X., Chen, Y., Wang, S. Q., Zhang, K., and Zhang, W. 2019. Credit default swaps and corporate innovation. Journal of Financial Economics 134(2): 474-500.
+Chang, X., Fu, K., Low, A., and Zhang, W. 2015. Non-executive employee stock options and corporate innovation. Journal of Financial Economics 115(1): 168-188.
+Chi, S. S., and Shanthikumar, D. M. 2017. Local bias in Google search and the market response around earnings announcements. The Accounting Review 92(4): 115-143.
+Cornaggia, J., Mao, Y., Tian, X., and Wolfe, B. 2015. Does banking competition affect innovation?. Journal of Financial Economics 115(1): 189-209.
+Cvijanović, D. 2014. Real estate prices and firm capital structure. The Review of Financial Studies 27(9): 2690-2735.
+Dai, L., Parwada, J. T., and Zhang, B. 2015. The governance effect of the media's news dissemination role: Evidence from insider trading. Journal of Accounting Research 53(2): 331-366.
+Davidson, R., Dey, A., and Smith, A. 2015. Executives' "off-the-job" behavior, corporate culture, and financial reporting risk. Journal of Financial Economics 117(1): 5-28.
+Davis, A. K., Guenther, D. A., Krull, L. K., and Williams, B. M. 2016. Do socially responsible firms pay more taxes?. The Accounting Review 91(1): 47-68.
+Dessaint, O., and Matray, A. 2017. Do managers overreact to salient risks? Evidence from hurricane strikes. Journal of Financial Economics 126(1): 97-121.
+Di Giuli, A., and Kostovetsky, L. 2014. Are red or blue companies more likely to go green? Politics and corporate social responsibility. Journal of Financial Economics 111(1): 158-180.
+Dougal, C., Parsons, C. A., and Titman, S. 2015. Urban vibrancy and corporate growth. The Journal of Finance 70(1): 163-210.
+Doyle, J. T., and Magilke, M. J. 2009. The timing of earnings announcements: An examination of the strategic disclosure hypothesis. The Accounting Review 84(1): 157-182.
+Duchin, R., and Sosyura, D. 2012. The politics of government investment. Journal of Financial Economics 106(1): 24-48.
+Duchin, R., and Sosyura, D. 2013. Divisional managers and internal capital markets. The Journal of Finance 68(2): 387-429.
+Dyreng, S. D., Lindsey, B. P., and Thornock, J. R. 2013. Exploring the role Delaware plays as a domestic tax haven. Journal of Financial Economics 108(3): 751-772.
+Engelberg, J. E., and Parsons, C. A. 2011. The causal impact of media in financial markets. The Journal of Finance 66(1): 67-97.
+Engelberg, J., and Parsons, C. A. 2016. Worrying about the stock market: Evidence from hospital admissions. The Journal of Finance 71(3): 1227-1250.
+Engelberg, J., Gao, P., and Parsons, C. A. 2013. The Price of a CEO's Rolodex. The Review of Financial Studies 26(1): 79-114.
+Farre-Mensa, J., and Ljungqvist, A. 2016. Do measures of financial constraints measure financial constraints?. The Review of Financial Studies 29(2): 271-308.
+Fee, C. E., Hadlock, C. J., and Pierce, J. R. 2013. Managers with and without style: Evidence using exogenous variation. The Review of Financial Studies 26(3): 567-601.
+Francis, J. R., Reichelt, K., and Wang, D. 2005. The pricing of national and city-specific reputations for industry expertise in the US audit market. The Accounting Review 80(1): 113-136.
+Garcia, D., and Norli, Ø. 2012. Geographic dispersion and stock returns. Journal of Financial Economics 106(3): 547-565.
+Glaeser, S. 2018. The effects of proprietary information on corporate disclosure and transparency: Evidence from trade secrets. Journal of Accounting and Economics 66(1): 163-193.
+Gow, I. D., Wahid, A. S., and Yu, G. 2018. Managing reputation: Evidence from biographies of corporate directors. Journal of Accounting and Economics 66(2-3): 448-469.
+Hasan, I., Hoi, C. K., Wu, Q., and Zhang, H. 2014. Beauty is in the eye of the beholder: The effect of corporate tax avoidance on the cost of bank loans. Journal of Financial Economics 113(1): 109-130.
+
+
+===== PDF page 50 (manuscript p. 48) =====
+
+Hasan, I., Hoi, C. K., Wu, Q., and Zhang, H. 2017. Does social capital matter in corporate decisions? Evidence from corporate tax avoidance. Journal of Accounting Research 55(3): 629-668.
+Hauser, R. 2018. Busy directors and firm performance: Evidence from mergers. Journal of Financial Economics 128(1): 16-37.
+He, G. 2015. The effect of CEO inside debt holdings on financial reporting quality. Review of Accounting Studies 20(1): 501-536.
+Heider, F., and Ljungqvist, A. 2015. As certain as debt and taxes: Estimating the tax sensitivity of leverage from state tax changes. Journal of Financial Economics 118(3): 684-712.
+Hilary, G., and Hui, K. W. 2009. Does religion matter in corporate decision making in America?. Journal of Financial Economics 93(3): 455-473.
+Hillert, A., Jacobs, H., and Müller, S. 2014. Media makes momentum. The Review of Financial Studies 27(12): 3467-3501.
+Hochberg, Y. V., and Lindsey, L. 2010. Incentives, targeting, and firm performance: An analysis of non-executive stock options. The Review of Financial Studies 23(11): 4148-4186.
+Hoi, C. K., Wu, Q., and Zhang, H. 2013. Is corporate social responsibility (CSR) associated with tax avoidance? Evidence from irresponsible CSR activities. The Accounting Review 88(6): 2025-2059.
+Hoi, C. K., Wu, Q., and Zhang, H. 2019. Does social capital mitigate agency problems? Evidence from Chief Executive Officer (CEO) compensation. Journal of Financial Economics 133(2): 498-519.
+Hollander, S., and Verriest, A. 2016. Bridging the gap: the design of bank loan contracts and distance. Journal of Financial Economics 119(2): 399-419.
+Houston, J. F., Jiang, L., Lin, C., and Ma, Y. 2014. Political connections and the cost of bank loans. Journal of Accounting Research 52(1): 193-243.
+Houston, J. F., Lin, C., Liu, S., and Wei, L. 2019. Litigation risk and voluntary disclosure: Evidence from legal changes. The Accounting Review 94(5): 247-272.
+Huang, A., Hui, K. W., and Li, R. Z. 2019. Federal judge ideology: A new measure of ex ante litigation risk. Journal of Accounting Research 57(2): 431-489.
+Ivković, Z., and Weisbenner, S. 2005. Local does as local is: Information content of the geography of individual investors' common stock investments. The Journal of Finance 60(1): 267-306.
+Ivković, Z., and Weisbenner, S. 2007. Information diffusion effects in individual investors' common stock purchases: Covet thy neighbors' investment choices. The Review of Financial Studies 20(4): 1327-1357.
+Jennings, J., Lee, J., and Matsumoto, D. A. 2017. The effect of industry co-location on analysts' information acquisition costs. The Accounting Review 92(6): 103-127.
+Jha, A., and Chen, Y. 2015. Audit fees and social capital. The Accounting Review 90(2): 611-639.
+Karpoff, J. M., Schonlau, R. J., and Wehrly, E. W. 2017. Do takeover defense indices measure takeover deterrence?. The Review of Financial Studies 30(7): 2359-2412.
+Kedia, S., and Rajgopal, S. 2011. Do the SEC's enforcement preferences affect corporate misconduct?. Journal of Accounting and Economics 51(3): 259-278.
+Kedia, S., Koh, K., and Rajgopal, S. 2015. Evidence on contagion in earnings management. The Accounting Review 90(6): 2337-2373.
+Kini, O., Shenoy, J., and Subramaniam, V. 2017. Impact of financial leverage on the incidence and severity of product failures: Evidence from product recalls. The Review of Financial Studies 30(5): 1790-1829.
+Klasa, S., Ortiz-Molina, H., Serfling, M., and Srinivasan, S. 2018. Protection of trade secrets and capital structure decisions. Journal of Financial Economics 128(2): 266-286.
+Kostovetsky, L. 2015. Political capital and moral hazard. Journal of Financial Economics 116(1): 144-159.
+Kraft, A. G., Vashishtha, R., and Venkatachalam, M. 2018. Frequent financial reporting and managerial myopia. The Accounting Review 93(2): 249-275.
+Kubick, T. R., Lockhart, G. B., Mills, L. F., and Robinson, J. R. 2017. IRS and corporate taxpayer effects of geographic proximity. Journal of Accounting and Economics 63(2-3): 428-453.
+Kumar, A., Page, J. K., and Spalt, O. G. 2011. Religious beliefs, gambling attitudes, and financial market outcomes. Journal of Financial Economics 102(3): 671-708.
+Law, K. K., and Mills, L. F. 2015. Taxes and financial constraints: Evidence from linguistic cues. Journal of Accounting Research 53(4): 777-819.
+Lerner, J. 2006. The new new financial thing: The origins of financial innovations. Journal of Financial Economics 79(2): 223-255.
+Li, Y., Lin, Y., and Zhang, L. 2018. Trade secrets law and corporate disclosure: Causal evidence on the proprietary cost hypothesis. Journal of Accounting Research 56(1): 265-308.
+
+
+===== PDF page 51 (manuscript p. 49) =====
+
+Ljungqvist, A., Zhang, L., and Zuo, L. 2017. Sharing risk with the government: How taxes affect corporate risk taking. Journal of Accounting Research 55(3): 669-707.
+Lou, D. 2014. Attracting investor attention through advertising. The Review of Financial Studies 27(6): 1797-1829.
+Ma, M. 2017. Economic links and the spillover effect of earnings quality on market risk. The Accounting Review 92(6): 213-245.
+McGuire, S. T., Omer, T. C., and Sharp, N. Y. 2012. The impact of religion on financial reporting irregularities. The Accounting Review 87(2): 645-673.
+Morsfield, S. G., and Tan, C. E. 2006. Do venture capitalists influence the decision to manage earnings in initial public offerings?. The Accounting Review 81(5): 1119-1150.
+Mukherjee, A., Singh, M., and Žaldokas, A. 2017. Do corporate taxes hinder innovation?. Journal of Financial Economics 124(1): 195-221.
+Nikolaev, V. V. 2018. Scope for renegotiation in private debt contracts. Journal of Accounting and Economics 65(2-3): 270-301.
+Ovtchinnikov, A. V., and Pantaleoni, E. 2012. Individual political contributions and firm performance. Journal of Financial Economics 105(2): 367-392.
+Parsons, C. A., Sulaeman, J., and Titman, S. 2018. The geography of financial misconduct. The Journal of Finance 73(5): 2087-2137.
+Reppenhagen, D. A. 2010. Contagion of accounting methods: Evidence from stock option expensing. Review of Accounting Studies 15(3): 629-657.
+Ross, D. G. 2010. The "dominant bank effect:" How high lender reputation affects the information content and terms of bank loans. The Review of Financial Studies 23(7): 2730-2756.
+Schwert, M. 2018. Bank capital and lending relationships. The Journal of Finance 73(2): 787-830.
+Seasholes, M. S., and Zhu, N. 2010. Individual investors and local bias. The Journal of Finance 65(5): 1987-2010.
+Shahrur, H. 2005. Industry structure and horizontal takeovers: Analysis of wealth effects on rivals, suppliers, and corporate customers. Journal of Financial Economics 76(1): 61-98.
+Shevlin, T., Thornock, J., and Williams, B. 2017. An examination of firms' responses to tax forgiveness. Review of Accounting Studies 22(2): 577-607.
+Shive, S. 2012. Local investors, price discovery, and market efficiency. Journal of Financial Economics 104(1): 145-161.
+Shue, K. 2013. Executive networks and firm policies: Evidence from the random assignment of MBA peers. The Review of Financial Studies 26(6): 1401-1442.
+Stuart, T. E., and Yim, S. 2010. Board interlocks and the propensity to be targeted in private equity transactions. Journal of Financial Economics 97(1): 174-189.
+Vashishtha, R. 2014. The role of bank monitoring in borrowers' discretionary disclosure: Evidence from covenant violations. Journal of Accounting and Economics 57(2-3): 176-195.
+Wang, Y., and Xia, H. 2014. Do lenders still monitor when they can securitize loans?. The Review of Financial Studies 27(8): 2354-2391.
+Yost, B. P. 2018. Locked-in: The effect of CEOs' capital gains taxes on corporate risk-taking. The Accounting Review 93(5): 325-358.
+
+
+===== PDF page 52 (manuscript p. 50) =====
+
+Appendix B. Alternative data sources for state of corporate headquarters
+
+This appendix discusses Heider and Ljungqvist (2015) and the SEC header file as two alternative sources of data on state of corporate headquarters.
+
+Heider and Ljungqvist
+
+Heider and Ljungqvist (2015) make manual corrections to the 2013 Compustat file which they have shared with other researchers. They provide a list of corrections that would make the 2013 Compustat file accurate. While the corrections themselves are not problematic, it is problematic to apply these corrections to more recent Compustat files for two reasons.
+
+    1) These corrections were derived only on the specific sample used by Heider and Ljungqvist (2015), a sample that excluded financials and utilities and focuses only on NYSE/NASDAQ/AMEX listed companies. Applying these corrections to the broader universe of firms on Compustat will not correct the state of headquarters for firms that were not in their sample.
+
+    2) These corrections are to the 2013 Compustat file. As a result, they will miss any subsequent changes in corporate headquarters and associated back-filling. For example, consider the firm that moved from Texas to California in 2015. In 2015, Compustat would have back-filled all of the firm's observations back to 1968 with a California headquarters. Applying the corrections would not correct for this, because the data from 1968 onward was correct as of 2013 and no corrections were recorded. In 2015, all observations for this firm between 1968–2014 would be incorrect and would indicate California headquarters.
+
+Given these issues, Heider and Ljungqvist share their corrections with the following caveats:
+
+    ** This Stata do-file corrects Compustat's backfilled HQ states to actual historic HQ states for the period 1989-2011.
+      * It is advisable to delete pre-1989 observations, as the code will otherwise backfill pre-1989 observations.
+      * For similar reasons, it is advisable to delete post-2011 observations: the code will not correct post-2011 errors in Compustat.
+
+We clarify it is not sufficient to simply delete post-2011 observations. Because of back-filling, all observations, even those before 2011, will be incorrect if the firm moved after 2013. The literature seems to be unaware of these issues—these issues not withstanding—a large and growing number of published and unpublished papers continues to apply the Heider and Ljungqvist corrections to recent Compustat files (e.g., Hanlon, Verdi, and Yost 2021; Lai, Li, and Yang 2020).
+
+We assess error rates in the state of corporate headquarters if the Heider and Ljungqvist corrections were applied to the current Compustat file. We repeat the analysis in Table 6, comparing the listed state of headquarters on each file against the firm's annual 10-K filing. Table B1 presents results. Column (1) presents error rates for the 2019 Compustat file after applying the Heider and Ljungqvist corrections. Consistent with the corrections missing any change in headquarters and associated backfilling subsequent to 2013, we find error rates of 10.8% in 1996 that decline to
+
+
+===== PDF page 53 (manuscript p. 51) =====
+
+4.8% in 2013. The findings in Table B1 make clear that simply deleting observations after 2011 will not rectify the problem.
+
+SEC Header
+
+The SEC maintains a header file for each corporate filing, and this file contains the state of headquarters and business address. However, these header files are not always current and are sometimes updated with a significant lag. For example, Bemis Company moved its headquarters from Minnesota to Wisconsin in 2006, but the SEC header file continues to show Minnesota as the state of headquarters through 2010. Column (2) of Table B1 presents error rates for the SEC header file. Of all data sources considered, the SEC header best replicates the state of headquarters listed on the firm's annual 10-K filing. Column (2) shows error rates for the SEC header data are consistently around 2%.
+
+[TABLE B1: Error rates in alternative data sources. (part 1 of 2, table and start of the note; continues on page 54) -> figures/table-12-appendix-b1-alternative-sources-error-rates-part1-121226.png]
+(Note: the file is numbered table-12 only to keep the reading order of all tables in this folder; the PDF calls it Table B1.)
+
+
+===== PDF page 54 (manuscript p. 52) =====
+
+[TABLE B1 (note, continued): Error rates in alternative data sources. (part 2 of 2, rest of the table note) -> figures/table-12-appendix-b1-alternative-sources-error-rates-part2-121226.png]
+
+===== END OF DOCUMENT =====

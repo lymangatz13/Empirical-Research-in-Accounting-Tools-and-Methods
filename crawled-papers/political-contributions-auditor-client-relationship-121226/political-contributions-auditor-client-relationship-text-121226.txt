@@ -1,0 +1,712 @@
+TITLE: Political contributions and the auditor–client relationship
+AUTHORS: Frank Heflin; Dana Wallace
+SOURCE PDF: Business_Fin_Account_-_2024_-_Heflin_-_Political_contributions_and_the_auditor_client_relationship.pdf
+JOURNAL: Journal of Business Finance & Accounting (J Bus Fin Acc. 2024;51:2668–2708), DOI: 10.1111/jbfa.12791
+PAGES: 41 PDF pages (journal pages 2668–2708)
+CONVERTED: 2026-12-12
+
+CONVENTIONS USED IN THIS FILE
+- "===== PDF page N (journal p. X) =====" marks each page break.
+- Footnote markers in the text appear as [^N]; the footnote text is given at the bottom of the page on which it appears.
+- Tables are not transcribed. Each table is referenced as [TABLE N: caption -> figures/<file>.png]; open the PNG to read it.
+- Running headers ("HEFLIN AND WALLACE", "JBFA", page numbers) and the Wiley download/licence watermark printed in the right margin of each page are omitted.
+- Italic emphasis in the PDF cannot be shown in plain text; the words are kept as printed.
+- Equations are kept as plain text, as printed; subscripts are shown in square brackets (e.g., POLCON[it−1] = POLCON with subscript it−1).
+
+
+===== PDF page 1 (journal p. 2668) =====
+
+Received: 7 January 2020 | Revised: 12 January 2024 | Accepted: 17 January 2024
+DOI: 10.1111/jbfa.12791
+
+ARTICLE
+
+Political contributions and the auditor–client relationship
+
+Frank Heflin(1) | Dana Wallace(2)
+
+(1) Terry College of Business, Tull School of Accounting, University of Georgia, Athens, Georgia, USA
+(2) Kenneth G. Dixon School of Accounting, University of Central Florida, Orlando, Florida, USA
+
+Correspondence
+Frank Heflin, Terry College of Business, Tull School of Accounting, University of Georgia, Moore-Rooker Hall, 610 Lumpkin Street, Athens, GA 30602–6252, USA.
+Email: frank.heflin@uga.edu; fheflin@uga.edu
+
+Abstract
+We investigate the impact of audit client political contributions on various audit attributes. We find that, despite having poorer accruals quality, clients with higher political contributions have fewer restatements, receive no more going concern qualified opinions and receive fewer reported material weaknesses. Additionally, we find that auditors earn higher fees from and have longer tenure with their politically connected clients. Our evidence is indirect, but the totality of our results is most consistent with an economic bond between auditors and their politically connected clients, whereby clients are allowed more accounting discretion and receive fewer adverse audit outcomes, and the auditor charges a persistent risk premium. We conclude that client political connections likely influence audit outcomes because of either reduced scrutiny from regulators or direct influence on auditors. We extend a growing body of research on the consequences of corporate political connections.
+
+KEYWORDS
+accruals quality, audit fees, internal control, political contributions, restatements
+
+JEL CLASSIFICATION
+D72, G30, G32, M41, M42
+
+This is an open access article under the terms of the Creative Commons Attribution-NonCommercial-NoDerivs License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non-commercial and no modifications or adaptations are made.
+© 2024 The Authors. Journal of Business Finance & Accounting published by John Wiley & Sons Ltd.
+
+2668 | wileyonlinelibrary.com/journal/jbfa | J Bus Fin Acc. 2024;51:2668–2708.
+
+
+===== PDF page 2 (journal p. 2669) =====
+
+1 | INTRODUCTION
+
+Prior research suggests corporate political spending affords firms influence over various parties, including governments (Duchin & Sosyura, 2012; Faccio et al., 2006; Tahoun, 2014), lenders (Chaney et al., 2011; J. Houston et al., 2014) and regulators (Correia, 2014; Yu & Yu, 2011). Such influence allows politically connected firms to operate in a more relaxed regulatory environment (Chaney et al., 2011; Correia, 2014; Kim & Zhang, 2016; Yu & Yu, 2011). We find evidence suggesting that firms with higher political contributions (i.e., "political connectedness") receive more favorable audit outcomes. We then test for and find evidence suggesting that auditors receive higher compensation from, and longer tenure with, politically connected firms.
+
+Client political connections can influence audit outcomes through at least two channels—(1) reduced scrutiny from regulators and (2) direct influence on the auditor. First, prior research suggests that politically connected firms' influence can reduce scrutiny from regulators (e.g., Correia, 2014; Yu & Yu, 2011), including reduced likelihood of Securites and Exchange Commission (SEC) enforcement actions (Correia, 2014; Mehta & Zhao, 2020). Auditors likely recognize that well-connected clients are less likely to face financial reporting regulatory scrutiny and thus are more willing to provide such firms lax treatment. Second, prior research suggests political connections increase a client's prestige (D'Aveni, 1990). Auditors may be drawn to a client's prestige, and thus less willing to object to connected clients' accounting positions, because affiliation with a prestigious client can benefit the auditor. Additionally, research supports that a firm's political connections buy that firm political clout (e.g., Duchin & Sosyura, 2012; Goldman et al., 2013; Faccio et al., 2006; McCarten et al., 2022). Accordingly, for these reasons (reduced likelihood of regulatory scrutiny and influence from clients), we predict that politically connected clients obtain preferred audit outcomes.
+
+To test our prediction, we examine the relation between client political connectedness and several audit outcomes. Specifically, we investigate the relation between client corporate political action committee (PAC) contributions and (1) accruals quality, (2) financial restatements, (3) going concern opinions and (4) material weaknesses in internal control over financial reporting (MW) over the 2000–2010 sample period. We find that client political contributions are associated with poorer accruals quality. This result is consistent with prior literature (Ahmed et al., 2022; Chaney et al., 2011) and suggests auditors allow politically connected clients more discretion over accruals. However, we extend prior research and find that client political contributions are associated with fewer accounting restatements and MWs.[^1]
+
+Because prior research suggests poor accruals quality is associated with an increased likelihood of restatements and MWs (Dechow et al., 2011; Doyle et al., 2007b; K. L. Jones et al., 2008), our accruals quality results may initially seem inconsistent with our restatement and MW results. However, a potential explanation is that auditors are more lax with politically connected clients and initiate fewer restatements and report fewer MWs for politically connected firms despite the connected firms' poorer accruals quality. To provide additional evidence on this issue, we examine the association between accruals quality and restatements separately for politically connected and non-connected firms. Prior research (e.g., Dechow et al., 2011; K. L. Jones et al., 2008) concludes that poorer accruals quality is associated with a higher likelihood of restatements. We find that lower accruals quality is associated with higher probabilities of restatements for non-politically connected firms, consistent with prior research. However, for politically connected firms, we find no relation between accruals quality and restatements. This evidence is consistent with auditors being less stringent with politically connected clients with poor accruals quality, in terms of initiating restatements, despite the connected firms' poorer accruals quality. In other words, even as accruals quality declines for politically connected clients, they manage to avoid restatements. That auditors sometimes succumb to economic incentives to placate clients is consistent with prior research (Gendron, 2002; Hanlon, 1994; Radcliffe et al., 1994), including research
+
+Footnotes (page 2):
+[^1] We find no association between client political contributions and going concern audit opinions.
+
+
+===== PDF page 3 (journal p. 2670) =====
+
+examining periods after the Sarbanes–Oxley Act (SOX; Blay, 2005; Earley et al., 2008), provisions of which were intended to increase auditor independence.[^2]
+
+An implication of our result that auditors allow politically connected clients greater accounting discretion is that auditors are willing to take on additional risk with politically connected clients. That is, if auditors acquiesce to politically connected clients' demands for favorable audit outcomes, auditors take on additional risk that their acquiescence will become known and their reputation damaged. Auditors would presumably want compensation for this risk. Therefore, we conduct additional analyses assessing the compensation auditors receive from politically connected clients. First, we analyze audit fees. We find that clients with higher political contributions pay higher audit fees. Prior research suggests audit fees and audit risk are positively related (Bedard & Johnstone, 2004; Charles et al., 2010). Thus, our audit fee results are consistent with higher audit risk for politically connected clients. Second, we find that clients with higher political contributions pay higher non-audit fees. This suggests auditors earn additional compensation from politically connected clients that some prior research associates with weakened auditor independence (e.g., Frankel et al., 2002; Paterson & Valencia, 2011; Srinidhi & Gul, 2007). Third, we find client political contributions are associated with longer auditor tenure, suggesting auditors retain politically connected clients. Our results suggest politically connected clients are more lucrative for auditors and that auditors stay with politically connected clients longer. High compensation and long tenure are consistent with an economic bond between politically connected clients and their auditors (Ruyter & Wetzels, 1999).
+
+In summary, we document poorer accruals quality, fewer restatements, fewer MWs, higher audit and non-audit fees and longer auditor tenure for more politically connected clients. The totality of results from our various analyses is consistent with prestigious, well-connected clients using their clout and/or regulatory protections to influence auditors to acquiesce to client preferences.
+
+We conduct a variety of robustness analyses. These analyses include: (1) models that explicitly control for selection bias, (2) using lobbying expenditures as an alternative measure of political connections and (3) consideration of client importance and client visibility as constructs related to political connectedness. In all robustness analyses, the inferences from our primary analyses remain. Thus, the totality of our results seems most consistent with an economic bonding explanation, facilitated by client influence and/or auditor leniency. However, we stress that we are unable to provide direct evidence of auditor acquiescence, auditor lax treatment or economic bonding to politically connected clients. Accordingly, caution must be exercised when interpreting our results.
+
+Our study makes numerous contributions beyond prior research. To our knowledge, ours is the first analysis of whether US audit client political contributions influence audit outcomes. Prior research uses non-US audit markets and investigates political connections and single audit outcomes (e.g., audit fees—Gul, 2006; accruals quality—Ahmed et al., 2022; Chaney et al., 2011; and auditor choice—Guedhami et al., 2014).[^3] Our study differs from prior research in that (1) we conduct a far more comprehensive analysis of political connections and audit attributes (more attributes and larger samples) and (2) we focus on US audit markets. We use a large and comprehensive sample of US companies making PAC contributions constructed from the Federal Election Commission (FEC) corporate PAC database for the period 2000 through 2010. We focus on the US audit market (i.e., US audit clients) because the consequences of political connections likely differ between the United States and other countries. First, the US reporting and regulatory environment is quite different from many non-US markets. For example, US markets are characterized by generally higher levels of disclosure, greater financial reporting regulation, greater explicit restrictions on payments to government and regulatory officials and a more litigious reporting and securities market. Bribery, for instance, is an accepted business practice in many countries, but it is strictly prohibited and actively prosecuted in the United States (Wayne, 2012). Further, the United States and international auditing standards and corporate governance dif-
+
+Footnotes (page 3):
+[^2] Anecdotal evidence continues to support the notion that auditors sometimes acquiesce to clients, even in the litigious US market. For example, in 2010, Ernst & Young paid $10 million to settle a lawsuit claiming the audit firm helped Lehman Brothers Holdings Inc. deceive investors prior to its collapse in 2008 (Freifeld, 2015). See Section 2.1 for further discussion.
+[^3] US firms comprise 6.2% and 1.8% of the sample of politically connected firms in Chaney et al. (2011) and Guedhami et al. (2014), respectively. Gul (2006) utilizes a non-US sample of Malaysian firms.
+
+
+===== PDF page 4 (journal p. 2671) =====
+
+fer considerably (Lindberg & Seifert, 2011). Our sample has no country-level differences in characteristics such as legal regime, business culture and investor protection.
+
+Second, we contribute to a growing stream of accounting and finance literature investigating various outcomes associated with corporate political connectedness. For example, prior research documents politically connected firms are more tax-aggressive (Kim & Zhang, 2016), more likely to be bailed out by the government (Duchin & Sosyura, 2012; Faccio et al., 2006), more likely to receive government contracts (Goldman et al., 2013; Tahoun, 2014), pay their CEOs higher (Skaife et al., 2013) and enjoy lower costs of capital (Boubakri et al., 2012; J. Houston et al., 2014; Ngo & Susnjara, 2020) than non-connected firms. Mehta and Zhao (2020) find that firms in districts of US House of Representatives members with SEC oversight are less likely to be targets of enforcement actions. We extend prior studies by studying the consequences of political connections for the audit market, which is largely unaddressed by prior research. An exception is Elemes and Chen (2022), which (like us) address political connections in the audit market. However, they focus on the impact of auditor (rather than client) political connections on audit quality. They study Big 4 audit firms and find higher audit quality for politically connected audit offices, but this relation is weaker when the client is more politically connected. That the auditor political connections–accruals quality relation they find is weaker for more politically connected clients supports the evidence in our study that client political ties increase auditor leniency and increase client accounting discretion. Thus, while Elemes and Chen (2022) and our study consider different perspectives regarding political connections, together they allow for a deeper understanding of how political connections impact the audit.[^4]
+
+We also contribute to research that examines potential threats to auditor independence. For example, prior research suggests audit clients successfully "opinion shop" for both audit opinions (Lennox, 2000) and internal control opinions (Newton et al., 2015). DeFond and Zhang (2014) highlight opinion shopping as one of many factors that may be linked to compromised auditor independence. Prior research also provides support for auditor supply-side factors that may threaten auditor independence, such as low-balling (Chan, 1999; DeAngelo, 1981; Dye, 1991), client importance (Casterella et al., 2004) and audit market structure/concentration (Bandyopadhyay & Kao, 2004; Boone et al., 2012; J. R. Francis et al., 2013). The results of our study suggest auditor independence may weaken in the presence of client political connections.
+
+Finally, this study will likely be of interest to auditors and regulators. Our evidence suggests auditors may be subject, either intentionally or unintentionally, to certain biases when making audit decisions for politically connected clients. Our results extend prior research that finds lower detection and reporting of financial misconduct for politically connected firms (Mehta & Zhao, 2020). As such, audit firms and regulators will likely benefit from awareness of a potential bias related to client political ties. Further, a Supreme Court decision in 2010 (Citizens United v. Federal Election Commission) allows corporations to make unlimited, anonymous political expenditures to broadcast election advertisements for particular candidates. This decision triggered turmoil among stakeholders, who are demanding disclosure of such spending by firms. There have been appeals to the SEC for corporations to disclose the amounts of such political contributions in their annual filings (Wilkinson & Dwyer, 2011). Thus, whether client political contributions influence audit outcomes is likely of interest to regulators.
+
+2 | RELATED LITERATURE AND MOTIVATION
+
+2.1 | Political connections and lower regulatory oversight
+
+Client political connections might result in more auditor leniency because client political connections reduce regulatory oversight. Results in several studies support this notion. Correia (2014) finds that politically connected restatement firms are less likely subject to SEC enforcement actions and face lower penalties if prosecuted by the
+
+Footnotes (page 4):
+[^4] In other related work, Burnett et al. (2018) find that investors perceive auditors' lobbying on their clients' behalf as harmful to audit quality, but this does not translate into actual audit quality implications.
+
+
+===== PDF page 5 (journal p. 2672) =====
+
+SEC. She infers this result likely stems from firms using long-term political connections in exchange for regulatory favors. She concludes it is likely political "skill," rather than managerial distraction, that allows connected firms to interfere in the SEC's activities. Yu and Yu (2011) document that fraudulent firms that lobby reduce the likelihood their fraud is detected and avoid detection longer than fraudulent firms that do not lobby. The authors assert that lobbying makes fraud more difficult to uncover because firms can directly petition the fraud watchdogs and can lobby for favorable regulations. Kim and Zhang (2016) document that politically connected firms are more tax-aggressive and conjecture this is a result of connected firms having lower detection risk, better information related to future tax regulation and lower pressures for transparency. Last, Zhang and Zhang (2023) provide evidence consistent with political connections offering protections against expropriation by local government.
+
+A specific example of political connections reducing regulatory oversight is Enron. Testimony in US congressional hearings states that "Washington created the regulatory environment that allowed Enron executives to steal from thousands of families and Arthur Andersen auditors to look the other way" (U.S. House Energy and Commerce Committee, 2002).[^5] Beyond shaping the very regulations that impact a client, it is also possible that clients receive regulatory protections from politician-owners of clients' shares. Politicians who own shares of a company have incentives for that company to not, for example, restate its earnings or report a MW. Thus, it is possible for clients with such politician-shareholders to garner regulatory protections for a client from the politician's direct influence on the client's auditor. Overall, extant research suggests politically connected clients receive protections from regulators such as the SEC. It is plausible that one avenue of protection is influence on the client's auditor.
+
+Prior evidence also suggests capital market participants recognize the protections politically connected firms receive. Chaney et al. (2011) provide international evidence that earnings quality is lower for politically connected firms. The authors contend that political ties allow firms to provide lower-quality accounting information due to less pressure from politicians and regulators. Further, evidence in Chaney et al. (2011) suggests that poorer earnings quality is associated with a higher cost of debt (J. Francis et al., 2005) only for non-politically connected firms. They find no relation between earnings quality and the cost of debt for politically connected firms. Thus, politically connected firms do not suffer one of the negative consequences (i.e., a higher cost of capital) of poorer earnings quality. Chaney et al. (2011) infer politically connected firms avoid the cost of debt consequences of poor earnings quality, in part, due to lenders' awareness of connected firms' regulatory protections.
+
+In total, prior research suggests political connections result in less oversight from regulators. That is, due to the political connections they form, well-connected firms tend to operate in an environment where they are partially shielded from regulatory oversight. Auditors are likely aware that their politically connected clients are less prone to regulatory actions (e.g., SEC enforcement actions, SEC-initiated restatements, IRS investigation, etc.). Because their politically connected clients are less prone to regulatory actions, auditors are less likely to incur the costs of being associated with clients identified by regulators as having financial reporting and accounting deficiencies. Such costs include reputation damage and the direct costs of addressing the reporting deficiency with the client. Auditors are plausibly aware that they are less likely to incur such costs with politically connected clients and are therefore potentially less likely to object to client decisions and wishes regarding accounting and reporting issues. Thus, reduced regulatory oversight due to political connections potentially results in greater leniency from auditors.
+
+2.2 | Political connections and greater client influence
+
+Prior research supports the notion that corporate political activity buys firm's influence in two ways: by increasing the client's prestige and by building the client's political clout. Prestige is described as status, that is, membership in an elite
+
+Footnotes (page 5):
+[^5] A 2002 TIME article assesses Enron's (and in particular, CEO Kenneth Lay's) return on its political investments in Washington. The author notes that Lay's money got him, "A seat at the table for Dick Cheney's energy-policy formulations—OK, six seats—and the grace of the Enron-friendly energy policy that resulted. Possibly veto power over the head of the Federal Energy Regulatory Commission—former chief Curtis Hebert Jr. says Bush replaced him not long after Hebert declined Lay's demand for a friendlier stance toward energy deregulation. And a very big black book." (Pellegrini, 2002).
+
+
+===== PDF page 6 (journal p. 2673) =====
+
+economic, political or military social circle (D'Aveni, 1990). Political connections increase prestige and that prestige signals that management is competent, credible and trustworthy (D'Aveni, 1990). Within an audit firm's portfolio of clients, politically connected clients likely have more professional and community prestige. Such client prestige can benefit the auditor in either (or both) two ways. First, prestigious clients potentially increase the reputation of the audit firm, which can help attract other prestigious clients and increase auditor wealth. Second, prestigious clients potentially offer the auditor the possibility of desirable future employment. For both of these reasons, auditors may be more willing to agree with prestigious clients' opinions/wishes on accounting and reporting.
+
+Regarding political clout, Goldman et al. (2013) find a decline (increase) in procurement contracts for firms connected to the losing (winning) party following the 1994 US midterm election. Similarly, prior research shows that, on average, politically connected firms are more likely to receive government contracts (Boland & Godsell, 2021; Tahoun, 2014). Using different sample periods, both Faccio et al. (2006) and Duchin and Sosyura (2012) document that firms with political ties are more likely to receive government bailout funding. Further, Mehta and Zhao (2020) find that politicians strategically influence the timing of enforcement action announcements around election times, a tactic which is plausibly even more likely to occur when those politicians receive donations from the firms subject to enforcement. Further, McCarten et al. (2022) document that political connections are positively related to the time it takes to uncover corporate misconduct and settlement size, likely due to the tacit power wielded by connected firms whereby economic agents are unwilling to speak out against them. In total, results of existing research suggest politically connected firms obtain political clout that allows them to obtain favors in a likely quid-pro-quo arrangement. The clout that clients obtain through political connections potentially influences the auditor because, as prior research suggests, political connections provide the client with favoritism from politically influential people. As a result of their clout with politically influential people, politically connected clients may be able to influence political issues that are specifically of interest to auditors, such as mandatory audit firm rotation, tax strategy patents and aiding and abetting liability.[^6][^7]
+
+The notion of auditor leniency may seem implausible given the United States' strict regulatory and legal environment, particularly in the post-SOX era. However, both prior research and a number of anecdotal cases indicate auditors' strong commercial incentives (e.g., helping generate profit for clients and for the audit firm, pursuing growth, etc.) can overshadow auditors' professional duties (Gendron, 2002; Hanlon, 1994; Radcliffe et al., 1994). Extant research suggests auditors in both the pre- and post-SOX periods are sometimes willing to violate laws to boost firm profits or assist their clients to issue favorable financial statements (Sikka, 2008, 2009).[^8] In a 2011 PCAOB concept release statement, board member Steven Harris stated that SOX has not "eliminated the strong incentives that lead some auditors to serve the interests of the company paying the bills rather than those of the investors" (Harris, 2011).
+
+The 2008 financial crisis also provides evidence suggesting auditors are sometimes willing to turn a blind eye to questionable practices by their clients. Sikka (2009) lists over 25 distressed financial enterprises across the globe that received unqualified audit opinions on their financial statements immediately prior to the public announcement of
+
+Footnotes (page 6):
+[^6] All of the Big 4 audit firms and the AICPA made lobbying expenditures related to the issues of mandatory audit firm rotation (H.R. 1564), tax strategy patents (S. 139) and aiding and abetting liability (S. 1551). See the Center for Responsive Politics (opensecrets.org). Likewise, several audit clients lobbied on these issues, including Northwestern Mutual, Voya Financial, H&R Block, ACE Ltd, Allstate Insurance and Chubb Corp. Additional examples of political issues of interest to auditors can be found at http://www.aicpa.org/Advocacy/Issues/Pages/Issues.aspx.
+[^7] Audit firms also engage (sometimes heavily) in political spending (Knechel & Park, 2022; Thornburg & Roberts, 2008). To the extent auditor spending achieves the political outcome auditors seek, auditor political spending may reduce the influence that client political connections have on the auditor and bias our tests toward the null. However, client political connections are likely important to the auditor for at least two reasons. First, political outcomes are virtually never a certainty. Thus, client political connections can help sway a political outcome even if the auditor made political expenditures on an issue. Second, the client's political connections likely do not completely overlap with the auditors. For example, the auditor may have spent heavily on a particular campaign, but the client may have established connections with other elected officials that can influence outcomes. Additionally, the client may have connections relevant to political issues for which the auditor has not established connections.
+[^8] As an example, although US tax professionals are required to register tax avoidance schemes marketed by their clients with the IRS, a 2003 US Senate report found KPMG never registered a single one of its tax products (U.S. Senate Permanent Subcommittee on Investigations, 2003, p. 13). In an internal communication, one KPMG professional rationalized, "the IRS was not vigorously enforcing the registration requirement, the penalties for noncompliance were much less than the potential profits from selling the tax product..." (U.S. Senate Permanent Subcommittee on Investigations, 2003, p. 13). Another US Senate report notes, "PricewaterhouseCoopers sold generic tax products to multiple clients, despite evidence that some...were potentially abusive or illegal..." (U.S. Senate Permanent Subcommittee on Investigations, 2005, p. 7).
+
+
+===== PDF page 7 (journal p. 2674) =====
+
+financial difficulties or bankruptcy. Sikka (2009) notes that fee dependency and potential career advancement often give rise to conflicts of interest. A specific example is KPMG and New Century Financial Corporation, the second largest subprime mortgage lender in the United States. A bank examiner of New Century Financial Corporation stated:
+
+    "KPMG's engagement team acquiesced in New Century's departures from prescribed accounting methodologies and often resisted or ignored valid recommendations from specialists within KPMG. At times, the engagement team acted more as advocates for New Century, even when its practices were questioned by KPMG specialists who had greater knowledge of relevant accounting guidelines and industry practice" (United States Bankruptcy Court for the District Delaware, 2008, pp. 2, 6, 8).
+
+Thus, ample evidence exists that auditors can be influenced by clients when economic incentives are strong.
+
+In summary, client political connections potentially lead to greater auditor leniency because client political connections (1) reduce the risk of costly negative regulatory outcomes and (2) potentially provide the client with a greater ability to influence the auditor. This leads us to the following research question:
+
+    RQ: Do politically connected firms receive more favorable audit outcomes?
+
+3 | DATA AND METHODOLOGY
+
+3.1 | Data
+
+Following prior research (i.e., Cooper et al., 2010; Correia, 2014), we use corporate PAC donations to presidential, Senate or House candidate campaigns to measure the political connectedness of a firm. A PAC is a legal entity created in order to raise and spend money to elect and defeat candidates during election campaigns. PACs may be organized by labor unions, trade associations and corporations. We focus on contributions from corporate PACs, which are funded by shareholders and individuals employed by the sponsoring corporation. By US statute, corporate PAC contributions may not come from the corporation's treasury, PACs may receive up to $5000 from any individual, and PACs can contribute up to $5000 to a candidate committee per election and $15,000 to any national party committee per calendar year.[^9]
+
+Cooper et al. (2010) document that PAC contributions represent just a small percentage of candidates' campaign financing. They note, however, that if firms make large contributions relative to other contributors, they will likely gain a candidate's attention. Thus, it is likely that variation in PAC contributions captures meaningful variation in firms' political connectedness. Nonetheless, as detailed in Section 6, we conduct each of our main analyses using lobbying expenditures instead of PAC contributions, and our inferences are unchanged.[^10]
+
+The FEC tracks and publicly discloses on its website campaign contributions for Senate, House of Representatives and presidential races. We first use the FEC's Committee Master Files from 1979 through 2010 to generate a list of all historical PACs. We limit our treatment sample to PACs sponsored by corporate entities and use statistical software to match the entity name from the FEC to company names from Compustat.[^11] The FEC has separate files named "Contributions to Candidates from Committees," which we use to compute measures of firm-year campaign contributions from corporate-sponsored PACs (described in more detail below).[^12]
+
+Footnotes (page 7):
+[^9] These limits are subject to change each election cycle. Also, PACs often contribute to more than one candidate.
+[^10] We also address potential endogeneity in a firm's choice to participate in political activity in Section 6.
+[^11] We use the SAS function "COMPGED" to conduct a fuzzy name match file merge. See: http://support.sas.com/documentation/cdl/en/lrdict/64316/HTML/default/viewer.htm#a002206133.htm.
+[^12] Some prior studies on political connections remove firms from regulated industries (e.g., Chaney et al., 2011), but most do not (Cooper et al., 2010; Faccio et al., 2006; Goldman et al., 2009; Yu & Yu, 2011). In untabulated analyses, we estimate each of our main regressions after removing firms from regulated industries (SIC 6xxx or 49xx). The direction and significance levels of the coefficients on our political connectedness variables are unchanged.
+
+
+===== PDF page 8 (journal p. 2675) =====
+
+We obtain financial restatements from the Non-Reliance Restatements file, going concern opinions from the Audit Opinions file, material weaknesses in internal control over financial reporting (MWs) from the SOX 404 Internal Controls file and audit fees from the Audit Fees file, all from Audit Analytics. Audit fee data became publicly available in 2000, and MW disclosures were required for periods ending after November 2004, so these data limitations restrict our sample, which ends in 2010, to more recent years.[^13]
+
+3.2 | Sample and political connectedness measures
+
+We begin our sample construction with the universe of all firms on the merged Compustat North America and Audit Analytics databases for the years 2000 through 2010. Next, we obtain political contribution information from the FEC website and compute measures of political connectedness. We use three measures of political connectedness, utilizing the amount of each firm's PAC contributions.
+
+The first two measures follow prior research (Cooper et al., 2010; Correia, 2014). POLCON_TOT is the natural logarithm of one plus the rolling firm-year sum of total PAC contributions (US dollar amount) over years t − 5 through t − 1. The second measure, POLCON_CAND, is the natural logarithm of one plus the number of unique candidates supported annually, summed over years t − 5 through t − 1 for each firm-year. Thus, POLCON_TOT captures aggregate dollar amounts contributed, whereas POLCON_CAND captures the extent to which firms spread their donations to become connected to multiple candidates. We compute the dollar amount of PAC contributions and number of unique candidates supported per year from the period beginning November of year t − 1 through October of year t, following the election cycle calendar.
+
+We merge the sample of PAC contribution firm-years with the Compustat-Audit Analytics data to create a merged Compustat-Audit Analytics-FEC sample. We set POLCON_TOT (POLCON_CAND) equal to zero if the firm does not form a corporate PAC or make any corporate PAC donations in the years t − 1 through t − 5. Thus, our final sample includes firms both with and without PACs. Our third political connectedness variable, POLCON_DUM, is an indicator variable that equals one if in year t − 1, firm i made a PAC contribution greater than zero and equals zero otherwise.[^14]
+
+Our overall sample of 72,130 firm-year observations consists of 10,820 unique firms.[^15] Of the 72,130 firm-year observations, 6.35% represent PAC contribution firm-years. This percentage is comparable to the 7.11% of the sample firm-years that make PAC contributions in Correia (2014).
+
+3.3 | Research design
+
+Prior audit research assesses audit quality, as well as the potential for threatened auditor independence, by examining the properties of client earnings, implied earnings management behavior and the incidence of modified audit opinions (Becker et al., 1998; DeFond et al., 2002; Frankel et al., 2002). DeFond and Zhang (2014) label these audit quality proxies as "output measures," which include financial reporting quality, material misstatements and auditor communication. As such, our investigation of politically connected clients' influence over audit outcomes includes testing the relation between client political contributions and: (1) accruals quality, (2) financial restatements, (3) going concern audit opinions and (4) MWs.
+
+Footnotes (page 8):
+[^13] As previously mentioned, a 2010 Supreme Court ruling (Citizens United v. Federal Election Commission) allows corporations to make unlimited, anonymous political expenditures in order to broadcast election advertisements for particular candidates. As a robustness check (untabulated), we remove all observations from 2010 and find that the direction and significance of the political connectedness coefficients for each of our main tests remains unchanged.
+[^14] Note that we measure political connectedness for year t using year t − 5 through t − 1, while we measure audit variables in year t in order to ensure all political donations are made prior to the determination of the audit variable of interest. In an untabulated robustness check, we re-run each of our main tests using a contemporaneous measure of political connectedness, and we find that the direction and significance of our results are unchanged.
+[^15] Due to control variable data restrictions, sample sizes for our regression tests are smaller than this initial sample.
+
+
+===== PDF page 9 (journal p. 2676) =====
+
+3.3.1 | Accruals quality
+
+The audit literature often utilizes the quality of a firm's accruals to measure audit quality and to assess threats to audit quality (Becker et al., 1998). Poorer accruals quality for a client indicates the auditor allows that client more discretion over accounting accruals. To test the relation between client political contributions and accruals quality, we estimate the following regression[^16]:
+
+    AQ[it] = α1 + β1 POLCON[it−1] + β2 LOG_ASSET[it] + β3 LEV[it] + β4 LOSS[it] + β5 BIG4[it]
+             + β6 LOG_AGE[it] + β7 NEWFIN[it] + β8 BANKRUPTCY[it] + β9 LOG_SEGMENT[it]
+             + β10 MTB[it] + β11 LITIGATION[it] + β12 LOG_TENURE[it] + β13 ACQUIS[it]
+             + β14 LAG_ACCR[it] + β15 CFVOL[it] + β16 SALEVOL[it] + β17 OPCYCLE[it] + e[t],     (1)
+
+where AQ is the accruals quality, measured using the McNichols (2002) modification of the Dechow and Dichev (2002) accruals quality model. Within each year and two-digit SIC industry with at least 20 observations, we estimate the Dechow and Dichev (2002) model of total current accruals regressed on lagged, concurrent and future period's cash from operations. Following McNichols (2002), we adjust the Dechow and Dichev (2002) model by including changes in revenues from year t − 1 to year t and gross property, plant and equipment. All independent variables are scaled by average total assets. We utilize the absolute value of the firm-specific residual from this model to measure accruals quality. AQ is then the standard deviation of this residual over the previous 5 years[^17]; POLCON is either POLCON_DUM, POLCON_TOT or POLCON_CAND; LOG_ASSET is the natural logarithm of total assets; LEV is the total debt/total assets; LOSS equals one if the firm has net income < zero in either of the two previous fiscal years (years t or t − 1) and zero otherwise; BIG4 equals one if the firm's auditor is a Big 4 auditor and zero otherwise; LOG_AGE is the natural logarithm of the number of years the firm has existed on Compustat; NEWFIN equals one if the firm issued equity (greater than $10 M) or debt (greater than $1 M) in the current year and zero otherwise; BANKRUPTCY is Altman (1968) Z-score; LOG_SEGMENT is the natural logarithm of the total number of business and geographic segments; MTB is the market value of equity divided by common/ordinary equity; LITIGATION equals one if the firm operates in a high-litigation industry (SIC codes of 2833−2836, 3570−3577, 3600−3674, 5200−5961 and 7370−7374) and zero otherwise; LOG_TENURE is the natural logarithm of the number of years of auditor tenure; ACQUIS equals one if the firm makes any acquisitions in the current year and zero otherwise; LAG_ACCR is the income before extraordinary items plus depreciation minus cash flow from operating activities, scaled by total assets, all from year t − 1; CFOVOL is the standard deviation of firm i's operating cash flows scaled by total assets over years t − 4 to t; SALEVOL is the standard deviation of firm i's sales scaled by total assets over years t − 4 to t; and OPCYCLE is the natural logarithm of receivables to sales plus inventory to COGS multiplied by 365.
+
+All variables are measured in year t unless otherwise noted. If political connectedness is related to poorer (higher) accruals quality, β1 will be significantly positive (negative).[^18] We include controls as follows. Prior research (e.g., Ashbaugh et al., 2003; Chung & Kallapur, 2003; Frankel et al., 2002) shows accruals quality is associated with firm size (LOG_ASSETS), financial leverage (LEV), market-to-book ratio (MTB), auditor tenure (LOG_TENURE) and litigation risk (LITIGATION). We include controls for financial performance (LOSS and CFVOL), financial distress (BANKRUPTCY) and firm complexity (LOG_SEGMENT) based on evidence in J. R. Francis and Yu (2009) and Frankel et al. (2002). Francis and Yu (2009) find Big 4 auditors are less likely to allow earnings management than non-Big 4 auditors (BIG4). We control for firm age (LOG_AGE) since more mature firms might have more sophisticated financial reporting systems (Johnson et al., 2002). We also follow prior research (e.g., Ashbaugh et al., 2003; Frankel et al., 2002; Lim & Tan, 2008)
+
+Footnotes (page 9):
+[^16] Except in equations, we omit firm and time subscripts for brevity.
+[^17] Due to the 5-year rolling window needed to compute AQ, we utilize Compustat data prior to the beginning of our political contributions sample (i.e., prior to the year 2000). In addition, as a robustness test, we measure accruals quality using both the signed and absolute value of abnormal accruals, computed according to J. J. Jones (1991). Our results are very similar.
+[^18] Note that higher values of AQ indicate poorer accruals quality. Thus, a positive coefficient on β1 in Equation (1) indicates politically connected clients suffer from poorer accruals quality.
+
+
+===== PDF page 10 (journal p. 2677) =====
+
+and control for new financing (NEWFIN) and acquisition (ACQUIS) activities since both of these transactions may have different consequences for firms' accruals. We include last year's accruals (LAG_ACCR) because accruals reverse. We include industry and year fixed effects and report robust standard errors, clustered at the firm level (Hope et al., 2013; Hribar & Nichols, 2007).[^19]
+
+3.3.2 | Restatements
+
+Financial restatements are an additional ex-post indicator of audit quality (Palmrose & Scholz, 2004). To assess the relation between client political contributions and financial restatements, we estimate the following logistic regression:
+
+    Prob(RSTMT)[it] = f(α1 + β1 POLCON[it−1] + β2 LOG_ASSET[it] + β3 LEV[it] + β4 LOSS[it] + β5 BIG4[it]
+                      + β6 LOG_AGE[it] + β7 NEWFIN[it] + β8 BANKRUPTCY[it] + β9 LOG_SEGMENT[it]
+                      + β10 MTB[it] + β11 LITIGATION[it] + β12 LOG_TENURE[it] + β13 ACQUIS[it]
+                      + β14 LAG_ACCR[it] + β15 CFVOL[it] + β16 SALEVOL[it] + β17 OPCYCLE[it])     (2)
+
+where RSTMT equals one if firm i restated its financial statement in year t and zero otherwise; and CFO is the cash flow from operations scaled by total assets.[^20] All other variables are as defined previously.
+
+A positive (negative) β1 would indicate that political connectedness is associated with a higher (lower) probability of restatement. We utilize the same control variables as in Equation (1). Following prior research (e.g., Boone et al., 2014), we include industry and year fixed effects and report robust standard errors, clustered at the firm level.
+
+3.3.3 | Going concern opinions
+
+Prior research utilizes going concern opinions to examine auditor independence (DeFond et al., 2002) and to measure audit quality (J. R. Francis & Yu, 2009). We test the relation between client political contributions and the likelihood of going concern opinions by estimating the following logistic regression[^21]:
+
+    Prob(GC)[it] = f(α1 + β1 POLCON[it−1] + β2 LOG_ASSET[it] + β3 LEV[it] + β4 LOSS[it]
+                   + β5 BIG4[it] + β6 LOG_AGE[it] + β7 NEWFIN[it] + β8 BANKRUPTCY[it]
+                   + β9 CFVOL[it] + β10 ROA[it] + β11 CR[it] + β12 LOG_AUDITLAG[it] + β13 LAG_GC[it]),     (3)
+
+where GC equals one if the firm received a going concern opinion and zero otherwise; ROA is the net income/total assets; CR is the current assets divided by current liabilities; LOG_AUDITLAG is the natural logarithm of the number of days between the end of the fiscal year and the signature date of the audit opinion; and LAG_GC is the value of GC in year t − 1.
+
+All other variables are as defined previously, and all variables are measured in year t unless otherwise noted. If politically connected clients are able to successfully influence their auditors, we expect a lower incidence of going concern
+
+Footnotes (page 10):
+[^19] We use the Fama and French (1997) 48-industry definitions for all industry fixed effects.
+[^20] We use the Audit Analytics variable RESTATE to identify each financial restatement and exclude restatements due to clerical errors (RES_CLER_ERR must equal zero). Thus, our indicator variable, RSTMT, equals one in the period of restatement due to a non-clerical application error. Ideally, we would focus this analysis on auditor-initiated restatements given our focus on auditor behavior. Unfortunately, Audit Analytics does not identify the initiator of restatements. Thus, our data limit our ability to separate manager- versus auditor-initiated restatements. Even still, the auditor likely plays a role in a company's decision to restate its financials. As noted by Hogan and Jonas (2016), the audit profession encourages management to take responsibility of its financial reporting, and "companies may want to credit management with initiating the restatement as a signal of better internal controls" (p. 313).
+[^21] We conduct our going concern test using both our full sample of firm-years, and using a sample of financially distressed firms, following prior research (e.g., DeFond et al., 2002; J. R. Francis & Yu, 2009; Goh et al., 2013). We describe the results of both tests in Section 4 below, but we only tabulate estimation results using the sample of distressed firms.
+
+
+===== PDF page 11 (journal p. 2678) =====
+
+opinions and, therefore, a negative β1. We control for firm characteristics that prior research documents as determinants of going concern opinion reporting (DeFond et al., 2002; J. R. Francis & Yu, 2009). Specifically, we control for firm size (LOG_ASSET), performance (LOSS, CFVOL, ROA) and other indicators of financial health (LEV, BANKRUPTCY, CR, LAG_GC). We include BIG4 because prior research finds Big 4 firms are more likely to issue going concern opinions (DeFond et al., 2002). Prior research also suggests younger firms are more susceptible to failure (LOG_AGE) (Goh et al., 2013). We include new equity and debt issuances (NEWFIN) because firms raising capital during the year are less likely to receive a going concern audit opinion (Mutchler et al., 1997). We control for the timeliness of the audit (LOG_AUDITLAG) since prior research finds going concern opinions are associated with reporting delays (DeFond et al., 2002). Following prior research (e.g., Goh et al., 2013), we include industry and year fixed effects and cluster standard errors at the firm level.
+
+3.3.4 | Material weaknesses in internal control over financial reporting
+
+We assess whether client political contributions influence the likelihood the auditor identifies and reports material weaknesses in internal control over financial reporting (MWs) by estimating the following logistic regression:
+
+    Prob[MWB (orMWO)][it] = f(α1 + β1 POLCON[it−1] + β2 LOG_ASSET[it] + β3 LEV[it] + β4 LOSS[it]
+                            + β5 BIG4[it] + β6 LOG_AGE[it] + β7 LOG_SEGMENT[it] + β8 FOREIGN[it]
+                            + β9 SWITCH[it] + β10 RESTR[it]),     (4)
+
+where MWB equals one if the auditor discloses a MW and zero otherwise; MWO equals one if the auditor discloses one MW, two if the auditor discloses two MWs, three if the auditor discloses three or more MWs and zero otherwise[^22]; FOREIGN equals one if foreign exchange income is non-zero and zero otherwise; SWITCH equals one if the firm changed auditors and zero otherwise; and RESTR is −1 * (pre-tax restructuring costs/market value of equity). All other variables are as defined previously.
+
+We include control variables that prior research finds are significant determinants of MWs. Doyle et al. (2007a) document that MWs are more likely for firms that are smaller, younger, financially weaker, more complex and/or undergoing restructuring. Thus, we include controls for firm size (LOG_ASSET), firm age (LOG_AGE), financial distress (LOSS, LEV), complexity (FOREIGN and LOG_SEGMENT) and restructuring (RESTR). We also include a control for the engagement of a Big 4 auditor (BIG4) since prior research has shown firms that engage Big N auditors are more likely to disclose MWs (Ashbaugh-Skaife et al., 2007). Last, we control for auditor switching (SWITCH) because the new auditor may work more (less) diligently during the initial engagement period, and therefore be more (less) likely to identify MWs (Kinney & Shepardson, 2008). Following prior research (e.g., Doyle et al., 2007a), we include industry and year fixed effects and report robust standard errors, clustered at the firm level.
+
+4 | RESULTS
+
+4.1 | Descriptive statistics and correlations
+
+Table 1 reports descriptive statistics for our audit fee sample (from the merged Compustat-Audit Analytics-FEC dataset), which yields the largest number of observations (54,105) of all our tests.[^23] We winsorize all continuous, non-logged
+
+Footnotes (page 11):
+[^22] We estimate an ordered logistic regression when MWO is the dependent variable.
+[^23] Roughly 11,000 unique firms comprise the entire sample. The number of unique firms for the: (1) accruals quality, (2) restatements, (3) going concern, (4) MWs, (5) audit and non-audit fees and (6) auditor tenure tests is roughly: (1) 4000, (2) 5000, (3) 5000, (4) 3500, (5) 9000 and (6) 6500, respectively. As shown [footnote continues on page 13] in Table 1, not all variables are available for each observation in the sample, which partially explains the sample size differences among our various tests. Additionally, not all of the audit outcome variables are available for the entire sample period (2000–2010). In untabulated analyses, we re-estimate each of the regressions from our main analyses using a consistent sample, and the direction and significance of the political connectedness coefficients in each test remain unchanged.
+
+
+===== PDF page 12 (journal p. 2679) =====
+
+[TABLE 1: Descriptive statistics. (part 1 of 2; continues on page 13) -> figures/table-01-descriptive-statistics-part1-121226.png]
+
+
+===== PDF page 13 (journal p. 2680) =====
+
+[TABLE 1 (Continued): Descriptive statistics. (part 2 of 2, includes the table note) -> figures/table-01-descriptive-statistics-part2-121226.png]
+
+control variables at the first and 99th percentiles to mitigate the influence of outliers. The mean of POLCON_DUM indicates that PAC contributions are made in approximately 7% of the firm-years in our sample. This is similar to Cooper et al.'s (2010) finding that 9.49% of firms listed on the combined CRSP/Compustat database have PACs. Moreover, the means of several variables commonly used in audit studies are comparable to the means in our study. For example, we (Whisenant et al., 2003) report a mean of 12.845 (12.482) for LOG_AUDITFEES, 0.273 (0.270) for INVREC and 0.425 (0.495) for LOSS. The mean for accruals quality of 2.242 appears high, compared to prior literature, but this is due to our multiplication of our accruals quality measure by 100.
+
+Panel A of Table 2 provides the Pearson correlations among our three political connectedness measures—POLCON_DUM and the unlogged (to aid in economic interpretation) versions of POLCON_TOT and POLCON_CAND. All three measures of political connectedness are significantly correlated with one another. Panel B of Table 2 provides summary contribution data for those firms that make PAC contributions. Contributing firms donate an average of $83,000 ($356,000) annually (over a 5-year window) to support 38 (176) unique candidates. Using a much longer sample period (1979 to 2004), Cooper et al. (2010) report an average of $64,694 of PAC contributions per firm per election cycle and 31 candidates supported. Similarly, Correia (2014) finds her sample of PAC-contributing firms spend an average of $40,000 to support 32 candidates annually over the sample period 1980–2006. Panel C of Table 2 shows the
+
+(The continuation of footnote 23 printed at the bottom of this page is included with footnote 23 under page 11.)
+
+
+===== PDF page 14 (journal p. 2681) =====
+
+[TABLE 2: Key correlation and summary statistics. (Panels A–C, includes the table note) -> figures/table-02-correlations-summary-statistics-121226.png]
+
+difference in the means for select firm characteristics between politically connected and non-connected firms. PAC-contributing firms are, on average, larger in size, stronger financial performers, less levered and have lower litigation risk than non-PAC-contributing firms.
+
+4.2 | Regression results
+
+We report the results of estimating our accruals quality model (Equation 1) in Table 3, using POLCON_DUM (column 1), POLCON_TOT (column 2) and POLCON_CAND (column 3) as the independent variables of interest. Regardless of the political connectedness measure, the coefficient is significantly positive at the 1% level, suggesting that clients with strong political connections have poorer accruals quality.[^24] Our evidence concerning political connections and
+
+Footnotes (page 14):
+[^24] We omit discussion of control variable results for the sake of brevity.
+
+
+===== PDF page 15 (journal p. 2682) =====
+
+[TABLE 3: Relation between political contributions and accruals quality. (part 1 of 2; continues on page 16) -> figures/table-03-accruals-quality-part1-121226.png]
+
+
+===== PDF page 16 (journal p. 2683) =====
+
+[TABLE 3 (Continued): Relation between political contributions and accruals quality. (part 2 of 2, includes the table note) -> figures/table-03-accruals-quality-part2-121226.png]
+
+accruals quality in US markets is consistent with the international evidence in Chaney et al. (2011). Our accruals quality evidence suggests auditors of politically connected clients allow those clients more discretion.
+
+Table 4 shows the results from estimating our restatements model (Equation 2). We find that client political contributions are associated with significantly fewer restatements for each measure of political connectedness at the 1% significance level. Prior research suggests poorer accruals quality is generally associated with more restatements (Dechow et al., 2011; K. L. Jones et al., 2008). Because auditors are one of the parties that identify accounting that results in restatements (Palmrose et al., 2004), the combination of poorer accruals quality and fewer restatements for politically connected clients is consistent with greater leniency by auditors for those clients. Further, we continue to find a significant negative association between political connections and restatements after controlling for accruals quality (see columns 4 through 6 in Table 4). We return to accruals quality and restatements in Section 6.
+
+We next estimate Equation (3), our going concern model. Following prior going concern research (e.g., DeFond et al., 2002; Francis & Yu, 2009; Goh et al., 2013), we restrict the sample to financially distressed firms. We measure financial distress using Altman (1968) Z-scores, where lower scores indicate poorer financial health. We rank our entire sample of firm-year observations based on that firm's Z-score for that year. We retain only the 25% of the sample with the lowest Z-scores (i.e., the bottom quartile) and refer to this as our distressed sample. We estimate Equation (3) on the distressed sample.[^25] Table 5 reports the results. None of the coefficients on the three POLCON measures are sig-
+
+Footnotes (page 16):
+[^25] We also run this test using a sample of distressed firms with the lowest Z-score quintile. Our results are unchanged.
+
+
+===== PDF page 17 (journal p. 2684) =====
+
+[TABLE 4: Relation between political contributions and restatements. (part 1 of 2; continues on page 18) -> figures/table-04-restatements-part1-121226.png]
+
+
+===== PDF page 18 (journal p. 2685) =====
+
+[TABLE 4 (Continued): Relation between political contributions and restatements. (part 2 of 2, includes the table note) -> figures/table-04-restatements-part2-121226.png]
+
+nificantly different from zero. Finally, we estimate Equation (3) after redefining GC to equal one if the firm receives a non-going concern modified opinion (such as an unqualified opinion with additional explanatory language). Again, none of the POLCON coefficients are significant (not tabulated). One caveat to this analysis is that the Altman Z-score (comprises firm fundamentals such as working capital, earnings and sales) may not appropriately reflect bankruptcy risk for politically connected firms since prior research finds connected firms are more likely to be bailed out by the government (Faccio et al., 2006; Duchin & Sosyura, 2012). Thus, conditional on having the same fundamentals, politically connected firms may be less likely to default.[^26]
+
+Columns 1 through 3 of Table 6 display results from estimating Equation (4) where the dependent variable is our binary material weakness variable, MWB. Columns 4 through 6 show results from estimating Equation (4) with the categorical variable MWO as the dependent variable. Irrespective of the dependent variable (MWB or MWO), the coefficients on all three POLCON variables are negative and statistically significant. Thus, our evidence suggests auditors
+
+Footnotes (page 18):
+[^26] To investigate this issue further, we re-estimate our going concern model using a sample of bankruptcy firms. We also estimate our going concern model using our financially distressed sample with the addition of an interaction between our political connectedness measures and a bankruptcy filing indictor. We continue to find no evidence of a relation between political connectedness and going concern opinions.
+
+
+===== PDF page 19 (journal p. 2686) =====
+
+[TABLE 5: Relation between political contributions and going concern opinions. (part 1 of 2, table and start of the note; continues on page 20) -> figures/table-05-going-concern-opinions-part1-121226.png]
+
+
+===== PDF page 20 (journal p. 2687) =====
+
+[TABLE 5 (Continued): Relation between political contributions and going concern opinions. (part 2 of 2, rest of the table note) -> figures/table-05-going-concern-opinions-part2-121226.png]
+
+are less likely to report an MW for firms with higher political contributions.[^27] Prior research, however, documents a higher likelihood of reporting an MW for firms with poorer accruals quality (Doyle et al., 2007b). We reported earlier that politically connected firms, on average, have poorer accruals quality. Since auditors are responsible for conducting an assessment of a firm's internal controls and for reporting MWs, this is again consistent with greater leniency by auditors for politically connected clients.[^28]
+
+4.3 | Synthesis
+
+A summary of our evidence is as follows: We find that higher client political contributions are associated with (1) poorer accruals quality, (2) fewer restatements and (3) fewer MWs. That politically connected clients, who report earnings of lower quality, do not experience more financial restatements nor report more MWs is at odds with prior research that documents a positive association between poor earnings quality and both financial restatements (Dechow et al., 2011; K. L. Jones et al., 2008) and MWs (Doyle et al., 2007b). One potential explanation for fewer restatements and MWs despite poorer accruals quality for politically connected clients is that auditors are more lenient with connected clients.[^29] If auditors are influenced by a client's political connections, auditors likely take on additional risk. Auditors plausibly demand additional compensation to be willing to accept that risk. In the next section, we conduct additional analyses that assess auditor compensation from politically connected clients.
+
+5 | AUDITOR COMPENSATION FROM POLITICALLY CONNECTED CLIENTS
+
+5.1 | Audit fees and auditor tenure analyses
+
+Prior research suggests the relation between auditor compensation and auditor leniency is complex. For example, some research suggests audit fees and audit risk are positively related, suggesting either a fee premium or greater
+
+Footnotes (page 20):
+[^27] Prior research provides some evidence that corporate governance influences the incidence of MWs (Hoitash et al., 2009; Krishnan, 2005), although conflicting evidence exists (Doyle et al., 2007a; Lin et al., 2011). We re-estimate Equation (4) after including a corporate governance control, CORPGOV, which is the Bebchuk et al. (2009) "E-Index." Our inferences are unchanged.
+[^28] Experimental evidence in Wolfe et al. (2009) also supports the notion that auditors' assessments of MWs can be subject to influence by management.
+[^29] What if auditors expend additional effort to constrain politically connected clients? While the additional effort by auditors might reduce restatements by connected clients relative to without the additional effort, we think it unlikely the auditor could make restatements less frequent for firms that are managing earnings more (politically connected firms) than for firms that are managing earnings less (non-connected firms).
+
+
+===== PDF page 21 (journal p. 2688) =====
+
+[TABLE 6: Relation between political contributions and material weaknesses. (part 1 of 2, table and start of the note; continues on page 22) -> figures/table-06-material-weaknesses-part1-121226.png]
+
+
+===== PDF page 22 (journal p. 2689) =====
+
+[TABLE 6 (Continued): Relation between political contributions and material weaknesses. (part 2 of 2, rest of the table note) -> figures/table-06-material-weaknesses-part2-121226.png]
+
+auditor effort, or both, for riskier clients (Bedard & Johnstone, 2004; Charles et al., 2010).[^30] However, other research suggests higher auditor compensation, in addition to compensating risk, can also create an economic bond between the auditor and the client (Khurana & Raman, 2006; Magee & Tseng, 1990). In other words, the higher compensation the auditor receives creates an economic incentive for the auditor to act leniently toward the client. Both forces (higher risk and economic bonding) could play a role in auditor compensation from politically connected clients. An implication of economic bonding is that both auditors and clients benefit from the bond and therefore likely maintain the relationship over a longer time period, suggesting longer auditor tenure, although as we note below, some research suggests audit quality increases with tenure. To assess the relation between audit fees and political contributions, we estimate the following regression:
+
+    LOG_AUDITFEES[it] = α1 + β1 POLCON[it−1] + β2 LOG_ASSET[it] + β3 LEV[it] + β4 LOSS[it] + β5 BIG4[it]
+                        + β6 LOG_SEGMENT[it] + β7 MTB[it] + β8 ROA[it] + β9 LOG_AUDITLAG[it]
+                        + β10 FOREIGN[it] + β11 SWITCH[it] + β12 GC[it] + β13 INVREC[it] + e[t],     (5)
+
+where LOG_AUDITFEES is the natural logarithm of audit fees; INVREC is [(inventory + accounts receivable)/total assets]. All other variables are as defined previously.
+
+We control for client firm characteristics including firm size (LOG_ASSET), complexity (FOREIGN, LOG_SEGMENT, MTB), risk (LEV, INVREC), profitability (ROA), financial health (LOSS, OPINION) and audit quality (BIG4) (Hay et al., 2006). We include LOG_AUDITLAG because longer audit delays likely indicate more complexity and difficulty resolving audit issues (Hay et al., 2006). We control for initial engagement years (SWITCH) because clients often obtain reduced fees from a new audit firm in order to win the new client's business (also known as low-balling; Simon & Francis, 1988). We include industry and year fixed effects and report robust standard errors, clustered at the firm level (Choi et al., 2010; Gul & Goodwin, 2010).
+
+Table 7 displays the results of estimating Equation (5). The coefficient on client political contributions is significantly positive at the 1% level for all three POLCON measures.[^31] Thus, our evidence strongly suggests that firms that are more politically active pay higher audit fees.
+
+Given our evidence that auditors charge higher audit fees for politically connected clients, likely to compensate for the additional risk that leniency poses, we next conduct two analyses (non-audit fees and auditor tenure) to pro-
+
+Footnotes (page 22):
+[^30] Audit risk is generally considered to consist of three components: inherent risk, control risk and engagement risk. See AU Section 312 (2006, pt. 21) and R. Houston et al. (1999) for clarification of each. Acquiescence to client demands likely increases inherent risk. Political connections could also influence control and engagement risk. For example, prior research links political contributions to poorer corporate governance due to increased agency problems (Aggarwal et al., 2012; Coates, 2012). Increased agency problems likely increase control risk. However, politically connected firms experience stronger future returns (Chen et al., 2015; Cooper et al., 2010), enjoy lower costs of equity (Boubakri et al., 2012) and debt (J. Houston et al., 2014) and are more conditionally conservative (Kong et al., 2017). These factors likely reduce engagement risk.
+[^31] Conflicting evidence exists regarding whether the relation between corporate governance and audit fees is positive or negative (Hay et al., 2006). In an untabulated analysis, we re-estimate Equation (5) with the inclusion of CORPGOV (defined previously). Our inferences are unaffected.
+
+
+===== PDF page 23 (journal p. 2690) =====
+
+[TABLE 7: Relation between political contributions and audit fees. (part 1 of 2, table and start of the note; continues on page 24) -> figures/table-07-audit-fees-part1-121226.png]
+
+
+===== PDF page 24 (journal p. 2691) =====
+
+[TABLE 7 (Continued): Relation between political contributions and audit fees. (part 2 of 2, rest of the table note) -> figures/table-07-audit-fees-part2-121226.png]
+
+vide insight into whether an economic bond exists between auditors and their politically connected clients. Several studies find support for the notion that non-audit service (NAS) fees create an economic bond between the auditor and the client resulting in greater auditor leniency (Frankel et al., 2002; Paterson & Valencia, 2011; Srinidhi & Gul, 2007).[^32] Accordingly, we investigate whether auditors earn greater NAS fees from politically connected clients. We re-estimate Equation (5), replacing the dependent variable with LOG_NASFEES. We remove LOG_AUDITLAG from the model because prior research does not suggest audit lag is a determinant of NAS fees. We add NEWFIN based on evidence that NAS fees are increasing in new financing costs (Whisenant et al., 2003). Results are shown in Table 8. All three of our political connectedness measures are positively related with NAS fees at the 1% level.[^33] That auditors earn more non-audit fees from clients with higher political contributions potentially increases the strength of the economic bond between the client and the auditor. Our NAS evidence suggests that our earlier results showing poorer accounting quality and fewer restatements for connected firms may be related to the lack of independence resulting from the provision of NAS in addition to (or rather than) the client prestige and regulatory protection arguments we provide earlier. One caveat of our empirical method is that our tests do not directly test for, and thus we are unable to disentangle with certainty, the mechanism through which client political connections impact the auditor.
+
+We next investigate auditor tenure. The evidence linking auditor tenure to audit quality and audit risk is somewhat mixed. While some prior research supports an "auditor learning" effect, wherein audit quality improves with tenure (Ghosh & Moon, 2005; Johnson et al., 2002; Mansi et al., 2004; Myers et al., 2003), other research supports an "auditor-client closeness" effect (Boone et al., 2008; Carey & Simnett, 2006; Davis et al., 2009), in which long auditor tenure diminishes the auditor's capacity for critical appraisal (Carey & Simnett, 2006). A strong economic bond between a client and its auditor potentially increases the incentive for the auditor to act leniently.
+
+Footnotes (page 24):
+[^32] Evidence that NAS fees reduce auditor independence is mixed. Audit firms argue that knowledge spillovers gained by providing both audit and NASs for a client increase the quality of the audit. Moreover, the legal liability exposure and the auditor's desire to uphold a reputation for integrity ensure that auditors remain independent. For example, some research finds no relation between NAS fees and discretionary accruals (Ashbaugh et al., 2003; Reynolds et al., 2004), going concern opinions (DeFond et al., 2002) and restatements (Kinney et al., 2004).
+[^33] Our fees results are also robust to using the natural logarithm of total fees as the dependent variable. Ashbaugh et al. (2003) posit that the total fee (i.e., the sum of audit and non-audit fees) is the more appropriate measure of the economic dependence of the auditor on the client.
+
+
+===== PDF page 25 (journal p. 2692) =====
+
+[TABLE 8: Relation between political contributions and non-audit fees. (part 1 of 2, table and start of the note; continues on page 26) -> figures/table-08-non-audit-fees-part1-121226.png]
+
+
+===== PDF page 26 (journal p. 2693) =====
+
+[TABLE 8 (Continued): Relation between political contributions and non-audit fees. (part 2 of 2, rest of the table note) -> figures/table-08-non-audit-fees-part2-121226.png]
+
+To test whether client political contributions are related to the length of auditor tenure, we estimate the following regression[^34]:
+
+    LOG_TENURE[it] = α1 + β1 POLCON[it−1] + β2 LOG_ASSET[it] + β3 LEV[it] + β4 LOSS[it] + β5 LOG_AGE[it]
+                     + β6 LITIGATION[it] + β7 LAG_ACCR[it] + β8 ROA[it] + β9 CR[it] + β10 FOREIGN[it]
+                     + β11 ASSETURN[it] + e[t],     (6)
+
+where ASSETURN is the ratio of sales to total assets. All other variables are as defined previously.
+
+We follow prior auditor tenure research and control for firm complexity (ASSETURN, CR, FOREIGN) and firm risk (ROA, LOSS, LITIGATION, LEV) because incumbent auditors are more familiar with the client's business and more likely to be retained (Gul et al., 2009). We include firm size (LOG_ASSET) because switching costs are higher for larger clients (Landsman et al., 2009). Mature firms are more likely to retain an auditor, so we control for firm age (LOG_AGE) (Gul et al., 2009). Last, we control for earnings quality (LAG_ACCR) since firms with higher earnings quality likely retain their auditor to signal their high earnings quality to the market (Gul et al., 2009). We include industry and year fixed effects and report robust standard errors, clustered at the firm level (e.g., Landsman et al., 2009).
+
+Table 9 shows results from estimating Equation (6). We find that political contributions are significantly positively related to auditor tenure at the 1% level, regardless of how we measure political connections. This result implies politically connected firms maintain longer relationships with their auditors and is consistent with the notion that auditors are more likely to form an economic bond with politically connected clients than non-connected clients.[^35]
+
+5.2 | Synthesis
+
+The results in this section are consistent with an economic bond between auditors and politically connected clients, which supports prior research that finds auditor–client interdependence is associated with greater commitment (Ruyter & Wetzels, 1999). Economic bonding between auditors and clients can exacerbate leniency from auditors toward clients if those clients make opportunistic accounting choices. Our audit fee results suggest auditors of politically connected clients receive additional compensation. That additional audit fee compensation may be partially to offset the additional risk the leniency creates and also may contribute to an economic bond with the client. Our non-
+
+Footnotes (page 26):
+[^34] For this test, we remove firms who were using Arthur Andersen as their auditor just prior to Arthur Andersen's collapse (2001). These firms were forced to switch auditors upon the bankruptcy of Andersen.
+[^35] In untabulated analysis, we estimate a logistic regression where the dependent variable is a binary variable indicating an auditor switch. Independent variables include our three versions of POLCON and control variables suggested by prior research. We find POLCON is significantly negatively associated with the likelihood of an auditor switch.
+
+
+===== PDF page 27 (journal p. 2694) =====
+
+[TABLE 9: Relation between political contributions and auditor tenure. (part 1 of 2, table and start of the note; continues on page 28) -> figures/table-09-auditor-tenure-part1-121226.png]
+
+
+===== PDF page 28 (journal p. 2695) =====
+
+[TABLE 9 (Continued): Relation between political contributions and auditor tenure. (part 2 of 2, rest of the table note) -> figures/table-09-auditor-tenure-part2-121226.png]
+
+audit fee results suggest auditors of politically connected clients also receive greater non-audit compensation, further strengthening any economic bonding effect. Our auditor tenure results are consistent with the notion that, because both the client and the auditor benefit from the arrangement, they maintain their association longer.
+
+Unlike many prior studies, we examine the association between client political connectedness and a wide range of audit outcomes (i.e., accruals quality, restatements, MWs, audit fees and auditor tenure). A limitation of our analysis is that we are unable to model how the auditor jointly determines these outcomes. However, an advantage of examining a rather comprehensive set of audit outcomes is that it provides a more complete picture of the relation between political connections and audit outcomes. Examining only one outcome often cannot rule out multiple interpretations. For example, if we examined only restatements, our results could be interpreted as politically connected clients have higher accounting quality or interpreted as more auditor leniency with politically connected clients. However, the combination of fewer restatements and lower accruals quality is more consistent with auditor leniency. In general, examining multiple audit outcomes narrows the list of possible interpretations.
+
+6 | ADDITIONAL ANALYSES
+
+6.1 | Economic significance
+
+Assessing economic significance in some of our models is complicated by (1) some of the dependent variables are in logarithmic form and (2) for accruals quality, the dependent variable is the standard deviation over 5 years of the residual from another model. Nonetheless, we gauge economic significance by removing the logarithm from the dependent variables to ease interpretation. We also assess the change in the audit-related dependent variable resulting from changing POLCON_DUM from zero to one while holding the control variables at their sample averages (i.e., we generate predictive margins for each of our analyses). Using this procedure, we find that moving from a non-politically connected client to a politically connected client is associated with, on average, an increase in AQ (which, recall, is an inverse measure of accruals quality) from 1.99 to 2.33; a decrease in the likelihood of a restatement from 8.6% to 5.9%; a decrease in the likelihood of MWs from 8.5% to 5.2%; an increase in audit fees from approximately $1.1 M to $3.4 M; an increase in non-audit fees from approximately $430,000 to $1.6 M; and an increase in auditor tenure from 8.5 to 9.3 years.
+
+6.2 | Consequences of poor earnings quality for politically connected firms
+
+Our earlier results suggest clients with stronger political connections have poorer accruals quality. Prior research suggests poorer earnings quality is associated with a higher probability of restatements (Dechow et al., 2011; K. L. Jones et al., 2008). Thus, if politically connected firms have poorer earnings quality, they should report more restatements. Yet, we document earlier that politically connected clients report fewer restatements, not more. This implies
+
+
+===== PDF page 29 (journal p. 2696) =====
+
+that the ordinarily positive relation between accruals quality and restatements does not obtain for politically connected clients. In other words, as accruals quality declines for politically connected clients, they are able to avoid restatements.
+
+To test this implication, we split our sample into two subsamples—one wherein POLCON_DUM equals one and the other wherein POLCON_DUM equals zero. For each subsample, we estimate the relation between restatements and accruals quality using the following model:
+
+    Prob(RSTMT)[it] = f(α1 + β1 AQ[it] + Σ CONTROLS[it]).     (7)
+
+The CONTROLS included in Equation (7) are the same as in our restatement model (Equation 2). Results are in Table 10. For the non-politically connected subsample (column 1), the AQ[it] coefficient is positive and statistically significant coefficient, consistent with prior research suggesting poorer accruals quality is associated with a higher restatement likelihood (Dechow et al., 2011; JK. L. ones et al., 2008). However, for the politically connected subsample (column 2), the coefficient on AQ[it] is insignificantly different from zero. Thus, our results are consistent with auditors not pushing politically connected clients toward restatements although those clients' accruals quality is poor. Our results are consistent with Chaney et al. (2011) who conclude that politically connected firms do not suffer higher costs of debt even as their accrual quality declines.
+
+6.3 | Lobbying expenditures
+
+We acknowledge that PAC contributions capture just one aspect of a firm's political connectedness. An alternative measure is lobbying activity (Chen et al., 2015). Accordingly, we conduct each of our analyses (accruals quality, restatement, MW, audit fee, non-audit fee and auditor tenure) using lobbying expenditures instead of corporate political contributions as our measure of client political connectedness. We use two measures of corporate lobbying activity: (1) lagged annual lobbying expenditures and (2) a binary variable indicating lobbying firm-years. We obtain lobbying expenditure data from the Center for Responsive Politics (OpenSecrets.org). Inferences from all our analyses (not tabulated) are unchanged.
+
+6.4 | Selection bias
+
+The decision to participate in the US political process is firm-specific. Thus, our sorting of firms into discrete groups (i.e., politically and non-politically active) is non-random, resulting in the possibility of coefficient bias in ordinary least squares estimates (Maddala, 1991). One approach to addressing selection bias is provided by Heckman (1979). Accordingly, we estimate a first-stage selection model of the decision to make a political contribution (POLCON_DUM). We use the following determinants of political participation based on Cooper et al. (2010): firm size (LOG_ASSET), sales (LOG_SALE), number of employees (LOG_EMP), number of business and geographic segments (LOG_SEGMENT), market-to-book ratio (MTB), leverage (LEV), cash flow (CF), an indicator for regulated industry (REG) and the percent of a firm's industry that is politically active (%POLACTIVE). We estimate the inverse Mills' ratio from this first-stage model and add the ratio to Equations (1) through (6) (see Lennox et al. 2012, for further details on selection models in accounting research).
+
+The use of the Heckman (1979) procedure requires we specify at least one variable (known as an "exclusion restriction") that is associated with political connectedness but is generally exogenous to audit outcomes and auditor compensation. We follow prior research (Correia, 2014) and select the percent of a firm's industry that is politically active (%POLACTIVE) as our exclusion restriction. Prior research suggests that the number of politically active firms within a firm's industry is a significant determinant of whether a firm is politically active (Cooper et al., 2010).
+
+
+===== PDF page 30 (journal p. 2697) =====
+
+[TABLE 10: Relation between accruals quality and restatements. (part 1 of 2; continues on page 31) -> figures/table-10-accruals-quality-restatements-part1-121226.png]
+
+
+===== PDF page 31 (journal p. 2698) =====
+
+[TABLE 10 (Continued): Relation between accruals quality and restatements. (part 2 of 2, includes the table note) -> figures/table-10-accruals-quality-restatements-part2-121226.png]
+
+Estimation results from the first-stage equation (not tabulated) reveal %POLACTIVE is the most significant determinant of POLCON_DUM, supporting its appropriateness as an exclusion restriction. We implement the Heckman (1979) procedure for each of our main dependent variables (accruals quality, restatements, MWs, audit and non-audit fees and auditor tenure) and both (in separate estimations) of our primary independent variables (POLCON_TOT and POLCON_CAND). Panel A of Table 11 displays the results from these second-stage regressions. Our results are somewhat weaker but qualitatively similar to those that we report earlier.[^36]
+
+We next construct a propensity score-matched (PSM) sample. Traditional multiple regression (i.e., Equations 1 through 6 in our study) assumes linear relations between independent and dependent variables, but Rubin (1979) notes that "a major problem...is that the linear model relating Y to X may be wrong." In other words, if the relation between independent and dependent variables is not linear, these models potentially suffer from functional form misspecification (Shipman et al., 2017). PSM helps alleviate functional form misspecification by matching observations of firms that make political connections (POLCON_DUM = 1) to observations with very similar characteristics but no political contributions (POLCON_DUM = 0). This allows us to adjust for the effects of all the potential characteristics that influence political involvement without making assumptions about the functional form of the relation between variables (Shipman et al., 2017).
+
+Footnotes (page 31):
+[^36] POLCON_TOT and POLCON_CAND are significant at the 10% level or better for each dependent variable except POLCON_TOT is not significant when accruals quality is the dependent variable. As an extra robustness test, we implement the Heckman (1979) procedure using the decision to make a lobbying expenditure as the first-stage model and use the amount of lobbying expenditures as the independent variable of interest in the second stage models. Our results, also displayed in Table 11, show lobbying spending is significantly related to accruals quality, restatements, audit fees, non-audit fees and auditor tenure at the 1% level and is unrelated to MWs.
+
+
+===== PDF page 32 (journal p. 2699) =====
+
+[TABLE 11: Analyses addressing selection bias. Panel A—Second stage of Heckman (1979) procedure. (part 1 of 3; printed rotated 90° in the PDF, so the image is sideways) -> figures/table-11-selection-bias-part1-121226.png]
+
+
+===== PDF page 33 (journal p. 2700) =====
+
+[TABLE 11 (Continued): Panel B—Propensity score-matched (PSM) sample; Panel C—Entropy-balance-weighted estimates (start). (part 2 of 3; printed rotated 90° in the PDF, so the image is sideways) -> figures/table-11-selection-bias-part2-121226.png]
+
+
+===== PDF page 34 (journal p. 2701) =====
+
+[TABLE 11 (Continued): Panel C—Entropy-balance-weighted estimates (end) and the table note. (part 3 of 3; printed rotated 90° in the PDF, so the image is sideways) -> figures/table-11-selection-bias-part3-121226.png]
+
+
+===== PDF page 35 (journal p. 2702) =====
+
+To implement PSM, we estimate a first-stage regression where the dependent variable is an indicator for political connectedness (POLCON_DUM or LOBBY_DUM) and a second-stage regression where the dependent variable is either accruals quality (AQ), restatements (RSTMT), material weaknesses (MWB), audit fees (LOG_AUDITFEES), non-audit fees (LOG_NASFEES) or auditor tenure (LOG_TENURE), depending on the test. The independent variables in both the first and second stage models include all the control variables from the respective equation of each audit outcome variable (i.e., Equations 1 through 6). We match treatment firms with non-treatment firms one-to-one without replacement and use a caliper distance of 0.03 following prior accounting research (Shipman et al., 2017).[^37] Our results are displayed in panel B of Table 11 and generally support the findings from our main analyses using traditional multiple regression. Specifically, we find political connectedness is significantly associated with poorer accruals quality, fewer restatements and MWs and higher audit and non-audit fees.[^38]
+
+Last, we employ entropy balancing to identify treatment and control samples of observations that appear as similar as possible. Instead of estimating a difference in propensity scores, however, we estimate weights for each observation in the control sample such that treatment (politically connected as defined by either POLCON_DUM or LOBBY_DUM) and control (non-politically connected) firms have the same mean for all control variables in the model. This approach differs from PSM in that it achieves covariate balance by construction. We then re-estimate each of our six models using the entropy-balanced samples. Our results are displayed in panel C of Table 11 and generally support the inferences from our main analyses. We find that political connectedness is significantly associated with poorer accruals quality, fewer restatements, higher audit and non-audit fees and longer auditor tenure. Overall, we conclude our inferences are robust in controlling for potential selection bias.
+
+6.5 | Client importance and visibility
+
+Prior research (e.g., Casterella et al., 2004) suggests large audit clients (relative to an audit firm's other clients) pay lower fees, which researchers interpret as resulting from the larger clients having greater bargaining power. In our setting, important clients are clients with strong political connections. Our results are not likely driven by political connectedness serving as a proxy for relative client size because we find politically connected firms pay higher not lower fees. Nonetheless, we investigate whether our inferences are influenced by controlling for relative client importance. We create a client importance variable (CLIENTIMPORT) following Casterella et al. (2004), measured as the natural logarithm of client sales, divided by the sum of logged sales for all firms in the industry audited by the company's auditor. We re-estimate each of the models from our main analyses, including CLIENTIMPORT as an additional independent variable in each model. The coefficients on our political connectedness variables remain largely at the same level of significance and all in the same direction as in our original estimations, save for the auditor tenure model, where the political connectedness variables lose significance.[^39] Thus, our measures of political connectedness likely capture an aspect of client importance and/or clout that is distinct from size-based measures of the client relative to other clients in the auditor's industry-client-portfolio.
+
+The extent to which politically connected clients are more visible than other firms could also impact auditor judgments. Similar to clients that provide relatively higher sales revenue to auditors, more visible clients could afford clients more bargaining power and, thus, more financial reporting discretion. Thus, we expect the client political connectedness effects documented in our main analyses to be exacerbated by client visibility. We acknowledge the
+
+Footnotes (page 35):
+[^37] We test for covariate balance in the PSM samples for each of the analyses we conduct. We find that Rubin's B is less than the recommended 25, Rubin's R is between the recommended 0.5 and 2, and the percentage bias is less than 10% for each of the covariates in all PSM samples (Rubin, 2001).
+[^38] POLCON_DUM is not significantly associated with accruals quality using PSM, but our lobbying indicator (LOBBY_DUM) remains significantly associated with poorer accruals quality (p = 0.001). Neither POLCON_DUM nor LOBBY_DUM is significantly associated with auditor tenure using propensity score matching.
+[^39] We also measure CLIENTIMPORT using the audit client's audit fees relative to the auditor's total audit fees within that client's industry. Results are nearly identical to those measuring importance using client sales relative to other clients in the auditor's industry-client-portfolio.
+
+
+===== PDF page 36 (journal p. 2703) =====
+
+possibility, however, that the reputational costs the auditor would incur if misreporting were subsequently discovered by another party may be higher if the client is more visible, suggesting more visible clients may be afforded less financial reporting discretion.
+
+To assess the impact of client visibility, we use four visibility measures, including firm size (LogMVE), institutional ownership (InstOwn), analyst following (Analyst) and media coverage (Media; Driskill et al., 2020).[^40] We then generate a visibility indicator (VISIBLE) for each of the four measures, which equals one if the firm-year visibility measure is in the top quartile of the sample observations and zero if the visibility measure is in the bottom quartile. Then, we re-estimate our accruals quality, restatement, MW, audit fee, non-audit fee and auditor tenure models, interacting the visibility indicator with the measure of political contributions. We expect a positive (negative) coefficient on the interaction term for the accruals quality, audit and non-audit fees and auditor tenure (restatement and MW) tests indicating a stronger effect of political connections for more visible firms.
+
+Our results (untabulated) provide some support for an interactive effect of visibility and political connections. Across all visibility measures, we generally find more visible firms exhibit incrementally fewer restatements and higher audit and non-audit fees than less visible firms. While our results are not statistically significant across all measures and in all audit settings, the totality of the evidence from this analysis is consistent with the argument that the greater the visibility of a connected firm, the stronger the association between political connections and audit-related outcomes.
+
+7 | CONCLUSION
+
+In this study, we investigate the impact of client political connectedness on audit outcomes. We predict auditors are more lenient with politically connected clients because such clients: (1) receive certain regulatory protections (Correia, 2014; Yu & Yu, 2011), which reduces potential reputational or misreporting costs and (2) possess political clout and/or prestige (D'Aveni, 1990) that is likely valuable to the auditor. To test the notion of greater auditor leniency for politically connected clients, we investigate the relation between audit client political contributions and several audit outcomes (accruals quality, financial restatements, going concern audit opinions and material weaknesses in internal control over financial reporting or MW) and auditor compensation (audit fees, non-audit fees and auditor tenure).
+
+We find that audit client political connectedness is associated with poorer accruals quality but fewer restatements and MWs. Our results support our prediction that auditors provide connected clients with more discretion over accruals and more lax treatment regarding restatements and MWs. We then investigate the compensation auditors receive from politically connected clients and auditors' length of tenure with them. We find auditors receive significantly higher audit and non-audit fees from politically connected clients and have longer tenure with them. We conclude our results are most consistent with the existence of an economic bond between auditors and politically connected clients, likely driven by connected clients' prestige and political clout as well as the regulatory protections afforded to those clients.
+
+This study provides several contributions for both academic researchers and practitioners. First, the political connectedness literature in accounting and finance documents the influence of political ties on several stakeholders, including shareholders (Boubakri et al., 2012), debt holders (J. Houston et al., 2014; Ngo & Susnjara, 2020) and regulators (Correia, 2014; Faccio et al., 2006). We extend this research by examining the influence of political connections on another important stakeholder, the auditor. We also bridge prior political connectedness research by examining the influence of political connections on not just one but several audit-related attributes. Thus, we are able to
+
+Footnotes (page 36):
+[^40] InstOwn is the percentage of total shares owned by financial institutions. We obtain the data for this measure from Thomson/Refinitiv's Institutional (13f) Holdings—s34 database. Analyst is the logarithm of one plus the number of analysts following the firm as of the fiscal year-end. We obtain the data for this measure from the I/B/E/S database. Media is the firm-year number of business press articles from the Dow Jones news archives using Ravenpack data.
+
+
+===== PDF page 37 (journal p. 2704) =====
+
+broadly assess the association between client political connections and audit outcomes. Overall, this study furthers the knowledge in the areas of both political connectedness and auditing.
+
+ACKNOWLEDGMENTS
+We thank workshop participants at Florida State University, the University of Central Florida and participants at the American Accounting Association Audit Midyear Meetings and American Accounting Association Annual Meetings and especially Allen Blay, Kenny Reynolds, James R. Moon, Rick Morton, Peter Pope (editor) and an anonymous reviewer for helpful comments on an earlier draft of this paper.
+
+DATA AVAILABILITY STATEMENT
+The source data that support the results of this study are from the Federal Election Commission website at https://www.fec.gov/data/and the U.S. Senate Lobbying Disclosures Database at https://soprweb.senate.gov/index.cfm?event=selectfields. We use a publicly available repository of these data at http://www.opensecrets.org/bulk-data. The remainder of our data is from subscription-based databases accessed through Wharton Research Data Services. Restrictions apply to the availability of these data, which are available from the authors upon permission of the data providers.
+
+ORCID
+Frank Heflin https://orcid.org/0000-0001-7766-1649
+Dana Wallace https://orcid.org/0000-0001-7407-9143
+
+REFERENCES
+Aggarwal, R., Meschke, F., & Wang, T. (2012). Corporate political donations: Investment or agency? Business and Politics, 14, 1–38.
+Ahmed, A. S., Duellman, S., & Grady, M. (2022). Political connections and the trade-off between real and accrual-based earnings management. Contemporary Accounting Research, 39, 2730–2757.
+Altman, E. I. (1968). Financial ratios, discriminant analysis, and the prediction of corporate bankruptcy. Journal of Finance, 23, 589–609.
+Ashbaugh, H., LaFond, R., & Mayhew, B. (2003). Do nonaudit services compromise auditor independence? Further evidence. The Accounting Review, 78, 611–639.
+Ashbaugh-Skaife, H., Collins, D., & Kinney, W. (2007). The discovery and reporting of internal control deficiencies prior to SOX-mandated audits. Journal of Accounting and Economics, 44, 166–192.
+AU Section 312. (2006). Audit risk and materiality in conducting an audit. PCAOB. https://pcaobus.org/oversight/standards/archived-standards/details/AU312
+Bandyopadhyay, S. P., & Kao, J. L. (2004). Market structure and audit fees: A local analysis. Contemporary Accounting Research, 21, 529–561.
+Bebchuk, L., Cohen, A., & Ferrell, A. (2009). What matters in corporate governance? The Review of Financial Studies, 22, 783–827.
+Becker, C. L., DeFond, M. F., Jiambalvo, J., & Subramanyam, K. R. (1998). The effect of audit quality on earnings management. Contemporary Accounting Research, 15, 1–24.
+Bedard, J., & Johnstone, K. (2004). Earnings manipulation risk, corporate governance risk, and auditors' planning and pricing decisions. The Accounting Review, 79, 277–304.
+Blay, A. D. (2005). Independence threats, litigation risk, and the auditor's decision process. Contemporary Accounting Research, 22, 759–789.
+Boland, M., & Godsell, D. (2021). Bureaucratic discretion and contracting outcomes. Accounting, Organizations and Society, 88, 101173.
+Boone, J. P., Khurana, I. K., & Raman, K. K. (2008). Audit firm tenure and the equity risk premium. Journal of Accounting, Auditing and Finance, 23, 115–140.
+Boone, J. P., Khurana, I. K., & Raman, K. K. (2012). Audit market concentration and auditor tolerance for earnings management. Contemporary Accounting Research, 29, 1171–1203.
+Boone, J. P., Khurana, K., & Raman, K. (2014). Did the 2007 PCAOB disciplinary order against Deloitte impose actual costs on the firm or improve its audit quality? The Accounting Review, 90, 405–441.
+
+
+===== PDF page 38 (journal p. 2705) =====
+
+Boubakri, N., Guedhami, O., Mishra, D., & Saffar, W. (2012). Political connections and the cost of equity capital. Journal of Corporate Finance, 18, 541–559.
+Burnett, B., Chen, H., & Gunny, K. (2018). Auditor-provided lobbying service and audit quality. Journal of Accounting, Auditing & Finance, 33, 402–434.
+Carey, P., & Simnett, R. (2006). Audit partner tenure and audit quality. The Accounting Review, 81, 653–656.
+Casterella, J. R., Francis, J. R., Lewis, B. L., & Walker, P. L. (2004). Auditor industry specialization, client bargaining power, and audit pricing. Auditing: A Journal of Practice & Theory, 23, 123–140.
+Chan, D. K. (1999). "Low-balling" and efficiency in a two-period specialization model of auditing competition. Contemporary Accounting Research, 16, 609–642.
+Chaney, P., Faccio, M., & Parsley, D. (2011). The quality of accounting information in politically connected firms. Journal of Accounting and Economics, 51, 58–76.
+Charles, S., Glover, S., & Sharp, N. (2010). The association between financial reporting risk and audit fees before and after the historic events surrounding SOX. Auditing: A Journal of Practice & Theory, 29, 15–39.
+Chen, H., Parsley, D., & Yang, Y. (2015). Corporate lobbying and firm performance. Journal of Business Finance & Accounting, 42, 444–481.
+Choi, J. H., Kim, J. B., & Yoonseok, Z. (2010). Do abnormally high audit fees impair audit quality? Auditing: A Journal of Practice & Theory, 29, 115–140.
+Chung, H., & Kallapur, S. (2003). Client importance, nonaudit services, and abnormal accruals. The Accounting Review, 78, 931–955.
+Coates, J. (2012). Corporate politics, governance, and value before and after Citizens United. Journal of Empirical Legal Studies, 9, 657–696.
+Cooper, M., Gulen, H., & Ovtchinnikov, A. (2010). Corporate political contributions and stock returns. The Journal of Finance, 65, 687–724.
+Correia, M. (2014). Political connections and SEC enforcement. Journal of Accounting and Economics, 57, 241–262.
+D'Aveni, R. A. (1990). Top managerial prestige and organizational bankruptcy. Organization Science, 1, 121–142.
+Davis, L., Soo, B., & Trompeter, G. (2009). Auditor tenure and the ability to meet or beat earnings forecasts. Contemporary Accounting Research, 26, 517–548.
+DeAngelo, L. (1981). Auditor independence, "low-balling" and disclosure regulation. Journal of Accounting and Economics, 3, 113–127.
+Dechow, P. M., & Dichev, I. D. (2002). The quality of accruals and earnings: The role of accrual estimation errors. The Accounting Review, 77, 35–59.
+Dechow, P. M., Ge, W., Larson, C. R., & Sloan, R. G. (2011). Predicting material accounting misstatements. Contemporary Accounting Research, 28, 17–82.
+DeFond, M., Raghunandan, K., & Subramanyam, K. (2002). Do non-audit service fees impair auditor independence? Evidence from going concern audit opinions. Journal of Accounting Research, 40, 1247–1274.
+DeFond, M., & Zhang, J. (2014). A review of archival auditing research. Journal of Accounting and Economics, 58, 275–326.
+Doyle, J., Ge, W., & McVay, S. (2007a). Determinants of weaknesses in internal control over financial reporting. Journal of Accounting and Economics, 44, 193–223.
+Doyle, J., Ge, W., & McVay, S. (2007b). Accruals quality and internal control over financial reporting. The Accounting Review, 82, 1141–1170.
+Duchin, R., & Sosyura, D. (2012). The politics of government investment. Journal of Financial Economics, 106, 24–48.
+Driskill, M., Kirk, M. P., & Tucker, J. W. (2020). Concurrent earnings announcements and analysts' information production. Accounting Review, 95, 165–189.
+Dye, R. (1991). Informationally motivated auditor replacement. Journal of Accounting and Economics, 14, 347–374.
+Earley, C. E., Hoffman, V. B., & Joe, J. R. (2008). Reducing management's influence on auditors' judgment: An experimental investigation of SOX 404 assessments. The Accounting Review, 83, 1461–1485.
+Elemes, A., & Chen, J. Z. (2022). Big 4 office political connections and client restatements. European Accounting Review, 31, 729–760.
+Faccio, M., Masulis, R., & McConnell, J. (2006). Political connections and corporate bailouts. The Journal of Finance, 61, 2597–2635.
+Fama, E., & French, K. (1997). Industry costs of equity. Journal of Financial Economics, 43, 153–193.
+Francis, J., LaFond, R., Olsson, P., & Schipper, K. (2005). The market pricing of accruals quality. Journal of Accounting and Economics, 39, 295–327.
+Francis, J. R., Michas, P. N., & Seavey, S. E. (2013). Does audit market concentration harm the quality of audited earnings? Evidence from audit market in 42 countries. Contemporary Accounting Research, 30, 325–355.
+Francis, J., & Yu, M. (2009). Big 4 office size and audit quality. The Accounting Review, 84, 521–1552.
+
+
+===== PDF page 39 (journal p. 2706) =====
+
+Frankel, R., Johnson, M., & Nelson, K. (2002). The relation between auditors' fees for nonaudit services and earnings management. The Accounting Review, 77, 71–105.
+Freifeld, K. (2015, April 15). Ernst & Young settles with N.Y. for $10 million over Lehman auditing. Reuters. https://www.reuters.com/article/us-ernst-lehman-bros/ernst-young-settles-with-n-y-for-10-million-over-lehman-auditing-idUSKBN0N61SM20150415
+Gendron, Y. (2002). On the role of the organization in auditors' client-acceptance decisions. Accounting, Organizations and Society, 27, 659–684.
+Ghosh, A., & Moon, D. (2005). Auditor tenure and perceptions of audit quality. The Accounting Review, 80, 585–612.
+Goh, B. W., Krishnan, J., & Li, D. (2013). Auditor reporting under Section 404: The association between the internal control and going concern audit opinions. Contemporary Accounting Research, 30, 970–995.
+Goldman, E., Rocholl, J., & So, J. (2009). Do politically connected boards affect firm value? Review of Financial Studies, 22, 2331–2360.
+Goldman, E., Rocholl, J., & So, J. (2013). Politically connected boards of directors and the allocation of procurement contracts. Review of Finance, 17, 1617–1648.
+Guedhami, O., Pittman, J., & Saffar, W. (2014). Auditor choice in politically connected firms. Journal of Accounting Research, 52, 107–162.
+Gul, F. (2006). Auditors' response to political connections and cronyism in Malaysia. Journal of Accounting Research, 44, 931–963.
+Gul, F., Fung, S., & Jaggi, B. (2009). Earnings quality: Some evidence on the role of auditor tenure and auditors' industry expertise. Journal of Accounting and Economics, 47, 265–287.
+Gul, F., & Goodwin, J. (2010). Short-term debt maturity structures, credit ratings, and the pricing of audit services. The Accounting Review, 85, 877–909.
+Hanlon, G. (1994). The commercialisation of accountancy—Flexible accumulation and the transformation of the service class. Macmillan.
+Harris, S. (2011). PCAOB meeting: Concept release on auditor independence and audit firm rotation. https://pcaobus.org/News/Speech/Pages/08162011_HarrisStatement.aspx
+Hay, D., Knechel, W. R., & Wong, N. (2006). Audit fees: A meta-analysis of the effect of supply and demand attributes. Contemporary Accounting Research, 23, 141–191.
+Heckman, J. (1979). The sample selection bias as a specification error. Econometrica, 47(1), 153–162.
+Hogan, B., & Jonas, G. A. (2016). The association between executive pay structure and the transparency of restatement disclosures. Accounting Horizons, 30, 307–323.
+Hoitash, R., Hoitash, U., & Bedard, J. (2009). Corporate governance and internal control over financial reporting: A comparison of regulatory regimes. The Accounting Review, 84, 839–867.
+Hope, O. K., Thomas, W. B., & Vyas, D. (2013). Financial reporting quality of U.S. private and public firms. The Accounting Review, 88, 1715–1742.
+Houston, R., Peters, M., & Pratt, J. (1999). The audit risk model, business risk, and audit-planning decisions. The Accounting Review, 74, 281–298.
+Houston, J., Jiang, L., Lin, C., & Ma, Y. (2014). Political connections and the cost of bank loans. Journal of Accounting Research, 52, 193–243.
+Hribar, P., & Nichols, C. (2007). The use of unsigned earnings quality measures in tests of earnings management. Journal of Accounting Research, 45, 1017–1053.
+Johnson, V., Khurana, I., & Reynolds, J. K. (2002). Audit-firm tenure and the quality of audit reports. Contemporary Accounting Research, 19, 637–660.
+Jones, J. J. (1991). Earnings management during import relief investigations. Journal of Accounting Research, 29, 193–228.
+Jones, K. L., Krishnan, G. V., & Melendrez, K. D. (2008). Do models of discretionary accruals detect actual cases of fraudulent and restated earnings? An empirical analysis. Contemporary Accounting Research, 25, 499–531.
+Khurana, I. K., & Raman, K. K. (2006). Do investors care about the auditor's economic dependence on the client? Contemporary Accounting Research, 23, 977–1016.
+Kim, C., & Zhang, L. (2016). Corporate political connections and tax aggressiveness. Contemporary Accounting Research, 33, 78–114.
+Kinney, W., Palmrose, Z., & Scholz, S. (2004). Auditor independence, nonaudit services, and restatements: Was the U.S. government right? Journal of Accounting Research, 42, 561–588.
+Kinney, W., & Shepardson, M. (2008). Do control effectiveness disclosures require SOX 404(b) internal control audits? A natural experiment with small U.S. public companies. Journal of Accounting Research, 49, 413–448.
+Knechel, W. R., & Park, H. J. (2022). Audit firm political connections and PCAOB inspection reports. Accounting, Organizations and Society, 100, 101335.
+
+
+===== PDF page 40 (journal p. 2707) =====
+
+Kong, X., Radhakrishnan, S., & Tsang, A. (2017). Corporate lobbying, visibility, and accounting conservatism. Journal of Business Finance & Accounting, 44, 527–557.
+Krishnan, J. (2005). Audit committee quality and internal control: An empirical analysis. The Accounting Review, 80, 649–675.
+Landsman, W. R., Nelson, K. K., & Rountree, B. R. (2009). Auditor switches in the pre- and post-Enron eras: Risk or realignment? The Accounting Review, 84, 531–558.
+Lennox, C. (2000). Do companies successfully engage in opinion-shopping? Evidence from the UK. Journal of Accounting and Economics, 29, 321–337.
+Lennox, C. S., Francis, J. R., & Wang, Z. (2012). Selection models in accounting research. The Accounting Review, 87, 589–616.
+Lim, C. Y., & Tan, H. T. (2008). Non-audit service fees and auditor quality: The impact of auditor specialization. Journal of Accounting Research, 46, 199–246.
+Lin, S., Pizzini, M., Vargus, M., & Bardhan, I. (2011). The role of the internal audit function in the disclosure of material weaknesses. The Accounting Review, 86, 287–323.
+Lindberg, D. L., & Seifert, D. L. (2011). A comparison of U.S. auditing standards with international standards on auditing. The CPA Journal, 81, 17–21.
+Maddala, G. (1991). A perspective on the use of limited-dependent and qualitative variables models in accounting research. The Accounting Review, 66, 788–807.
+Magee, R., & Tseng, M. (1990). Audit pricing and independence. The Accounting Review, 65, 315–336.
+Mansi, S., Maxwell, W., & Miller, D. (2004). Does auditor quality and tenure matter to investors? Evidence from the bond market. Journal of Accounting Research, 42, 755–793.
+McCarten, M., Diaz-Rainey, I., Roberts, H., & Tan, E. K. (2022). Political connections, tacit power and corporate misconduct. Journal of Business Finance & Accounting, 49, 1530–1552.
+McNichols, M. F. (2002). Discussion of the quality of accruals and earnings: The role of accrual estimation errors. The Accounting Review, 77, 61–69.
+Mehta, M. N., & Zhao, W. (2020). Politician careers and SEC enforcement against financial misconduct. Journal of Accounting and Economics, 69, 1–30.
+Mutchler, J. F., Hopwood, W., & McKeown, J. C. (1997). The influence of contrary information and mitigating factors on audit opinion decisions on bankrupt companies. Journal of Accounting Research, 35, 295–310.
+Myers, J., Myers, L., & Omer, T. (2003). Exploring the term of the auditor-client relationship and quality of earnings: A case for mandatory auditor rotation? The Accounting Review, 78, 779–799.
+Newton, N. J., Persellin, J. S., & Wang, D. (2015). Internal control opinion shopping and audit market competition. The Accounting Review, 91, 603–623.
+Ngo, T., & Susnjara, J. (2020). Government contracts and US bond yield spreads: A study on costs and benefits of materialized political connections. Journal of Business Finance & Accounting, 47, 1059–1085.
+Palmrose, Z. V., & Scholz, S. (2004). The circumstances and legal consequences of non-GAAP reporting: Evidence from restatements. Contemporary Accounting Research, 21, 139–180.
+Palmrose, Z. V., Richardson, V. J., & Scholz, S. (2004). Determinants of market reactions to restatement announcements. Journal of Accounting and Economics, 37, 59–89.
+Paterson, J., & Valencia, A. (2011). The effects of recurring and nonrecurring tax, audit-related, and other nonaudit services on auditor independence. Contemporary Accounting Research, 28, 1510–1536.
+Pellegrini, F. (2002 January 15). For Enron, Washington may have been a bad investment. TIME.
+Radcliffe, V., Cooper, D. J., & Robson, K. (1994). The management of professional enterprises and regulatory change: British accountancy and the Financial Services Act, 1986. Accounting, Organizations and Society, 19, 601–628.
+Reynolds, J. K., Deis, D., & Francis, J. (2004). Professional service fees and auditor objectivity. Auditing: A Journal of Practice & Theory, 23, 29–52.
+Rubin, D. B. (1979). Using multivariate matched sampling and regression adjustment to control bias in observational studies. Journal of the American Statistical Association, 74, 318–328.
+Rubin, D. B. (2001). Using propensity scores to help design observational studies: application to the tobacco litigation. Health Services and Outcomes Research Methodology, 2, 169–188.
+Ruyter, K., & Wetzels, M. (1999). Commitment in auditor-client relationships: Antecedents and consequences. Accounting, Organizations and Society, 24, 57–75.
+Shipman, J. E., Swanquist, Q. T., & Whited, R. L. (2017). Propensity score matching in accounting research. The Accounting Review, 92, 213–244.
+Sikka, P. (2008). Enterprise culture and accountancy firms: New masters of the universe. Accounting, Auditing and Accountability Journal, 21, 268–295.
+Sikka, P. (2009). Financial crisis and the silence of auditors. Accounting, Organizations and Society, 34, 868–873.
+Simon, D. T., & Francis, J. R. (1988). The effects of auditor change on audit fees: Tests of price cutting and price recovery. The Accounting Review, 63, 255–269.
+
+
+===== PDF page 41 (journal p. 2708) =====
+
+Skaife, H. A., Veenman, D., & Werner, T. (2013). Corporate lobbying and CEO pay (Working Paper). University of Texas at Austin.
+Srinidhi, B., & Gul, F. (2007). The differential effects of auditors' nonaudit and audit fees on accrual quality. Contemporary Accounting Research, 24, 595–629.
+Tahoun, A. (2014). The role of stock ownership by US members of Congress on the market for political favors. Journal of Financial Economics, 111, 86–110.
+Thornburg, S., & Roberts, R. R. (2008). Money, politics, and the regulation of public accounting services: Evidence from the Sarbanes-Oxley Act of 2002. Accounting, Organizations, and Society, 33, 229–248.
+United States Bankruptcy Court for the District Delaware. (2008). Final report of Michael J. Missal bankruptcy court examiner: In re: New Century Trs Holdings, Inc., a Delaware corporation, et al. https://graphics8.nytimes.com/packages/pdf/business/Final_Report_New_Century.pdf
+U.S. House Energy and Commerce Committee. (2002). Hearing of the House Energy and Commerce Committee—Subject: Enron/Andersen. Washington DC: Cannon House Office Building. https://www.govinfo.gov/content/pkg/CHRG-107hhrg77986/html/CHRG-107hhrg77986.htm
+U.S. Senate Permanent Subcommittee on Investigations. (2003). The tax shelter industry: The role of accountants, lawyers and financial professionals, US Government Printing Office, Washington DC. https://www.govinfo.gov/content/pkg/CPRT-108SPRT90655/pdf/CPRT-108SPRT90655.pdf
+U.S. Senate Permanent Subcommittee on Investigations. (2005). The role of professional firms in the US tax shelter industry, US Government Printing Office, Washington DC. https://www.govinfo.gov/content/pkg/CRPT-109srpt54/pdf/CRPT-109srpt54.pdf
+Wayne, L. (2012, September 3). Foreign firms most affected by a U.S. law barring bribes. New York Times.
+Whisenant, S., Sankaraguruswamy, S., & Raghunandan, K. (2003). Evidence on the joint determination of audit and nonaudit fees. Journal of Accounting Research, 41, 721–744.
+Wilkinson, F., & Dwyer, P. (2011, September 26). New ways to make money talk in campaign finance disclosure. Bloomberg Businessweek. https://www.bloomberg.com/view/articles/2011-09-26/new-ways-to-make-money-start-talking-in-campaign-finance-disclosure-view
+Wolfe, C., Mauldin, E., & Diaz, M. (2009). Concede or deny: Do management persuasion tactics affect auditor evaluation of internal control deviations? The Accounting Review, 84, 2013–2037.
+Yu, F., & Yu, X. (2011). Corporate lobbying and fraud detection. Journal of Financial and Quantitative Analysis, 46, 1865–1891.
+Zhang, H., & Zhang, J. (2023). Political corruption and accounting choices. Journal of Business Finance & Accounting, 50, 443–481.
+
+How to cite this article: Heflin, F., & Wallace, D. (2024). Political contributions and the auditor–client relationship. Journal of Business Finance & Accounting, 51, 2668–2708. https://doi.org/10.1111/jbfa.12791
+
+===== END OF DOCUMENT =====
